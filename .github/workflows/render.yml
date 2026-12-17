@@ -8,9 +8,9 @@ on:
         required: true
         default: "pyramid-5min"
       gl:
-        description: "WebGL backend (angle or swiftshader)"
+        description: "WebGL backend (swiftshader or swangle for Linux CPU)"
         required: false
-        default: "angle"
+        default: "swiftshader"
       crf:
         description: "Video quality CRF (lower = higher quality, 16-20 recommended)"
         required: false
@@ -44,10 +44,10 @@ jobs:
           sudo apt-get install -y --no-install-recommends \
             libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 \
             libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 \
-            libgbm1 libasound2t64 || sudo apt-get install -y --no-install-recommends \
+            libgbm1 libegl1 libgl1 libgles2 libasound2t64 || sudo apt-get install -y --no-install-recommends \
             libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 \
             libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 \
-            libgbm1 libasound2
+            libgbm1 libegl1 libgl1 libgles2 libasound2
           npx remotion browser ensure
 
       - name: Build final.json if missing
