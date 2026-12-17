@@ -8,9 +8,9 @@ on:
         required: true
         default: "pyramid-5min"
       gl:
-        description: "WebGL backend (swiftshader or swangle for Linux CPU)"
+        description: "WebGL backend (swangle recommended for Linux CPU)"
         required: false
-        default: "swiftshader"
+        default: "swangle"
       crf:
         description: "Video quality CRF (lower = higher quality, 16-20 recommended)"
         required: false
