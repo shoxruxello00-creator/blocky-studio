@@ -76,8 +76,8 @@ jobs:
             --muted \
             --gl="${{ inputs.gl }}" \
             --crf="${{ inputs.crf }}" \
-            --concurrency=2 \
-            --timeout=180000
+            --concurrency=1 \
+            --timeout=300000
 
       - name: Upload chunk
         uses: actions/upload-artifact@v4
