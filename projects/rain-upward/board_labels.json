@@ -1,0 +1,202 @@
+[
+ {
+  "n": 1,
+  "id": "01_aerial_world",
+  "t": 0,
+  "dur": 3.57,
+  "line": "In this world, rain falls upward into the sky.",
+  "look": "DAY_SUN",
+  "set": "aerialKingdoms",
+  "camera": "very wide, push-in 17 %"
+ },
+ {
+  "n": 2,
+  "id": "02_street_drop",
+  "t": 3.57,
+  "dur": 3.4,
+  "line": "You see, every drop lifts whatever it touches.",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "medium, whip-in, push-in 30 %"
+ },
+ {
+  "n": 3,
+  "id": "03_farmer_ties",
+  "t": 6.97,
+  "dur": 2.2,
+  "line": "Farmers tie cows to trees.",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 4,
+  "id": "04_kids_boots",
+  "t": 9.17,
+  "dur": 2.07,
+  "line": "Kids wear lead boots to school.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 6 %, pan/whip"
+ },
+ {
+  "n": 5,
+  "id": "05_one_rule",
+  "t": 11.23,
+  "dur": 4.47,
+  "line": "And there's only one rule. Never step outside when puddles hum.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 22 %"
+ },
+ {
+  "n": 6,
+  "id": "06_weird_part",
+  "t": 15.7,
+  "dur": 4.47,
+  "line": "But here's the weird part. Nobody checks why clouds stay grey all year.",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 7,
+  "id": "07_toby_intro",
+  "t": 20.17,
+  "dur": 2.77,
+  "line": "My name is Toby, and I collect scrap iron.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 15 %"
+ },
+ {
+  "n": 8,
+  "id": "08_pockets_iron",
+  "t": 22.93,
+  "dur": 3.27,
+  "line": "My pockets hold rusty bolts and heavy chains.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 9,
+  "id": "09_cole_mocks",
+  "t": 26.2,
+  "dur": 4.73,
+  "line": "Our fastest runner, Cole, calls me Anchor. Now everyone calls me Anchor.",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "medium, whip-in, push-in 32 %"
+ },
+ {
+  "n": 10,
+  "id": "10_grandpa_rule",
+  "t": 30.93,
+  "dur": 4.43,
+  "line": "Grandpa always says one thing. \"Nothing floats if you lock it down.\"",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 11,
+  "id": "11_street_hums",
+  "t": 35.37,
+  "dur": 3.07,
+  "line": "Then one Tuesday, the street began to hum.",
+  "look": "DUSK_MAGENTA",
+  "set": "waterStreet",
+  "camera": "medium, push-in 22 %, shake"
+ },
+ {
+  "n": 12,
+  "id": "12_silver_drops",
+  "t": 38.43,
+  "dur": 2.8,
+  "line": "Silver drops shot upward like needles.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 20 %, shake"
+ },
+ {
+  "n": 13,
+  "id": "13_cole_lifts",
+  "t": 41.23,
+  "dur": 3.1,
+  "line": "Cole sprinted for shelter, then lifted off his feet.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 14,
+  "id": "14_mayor_ropes",
+  "t": 44.33,
+  "dur": 2.77,
+  "line": "The mayor threw ropes. They floated away.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 15,
+  "id": "15_guards_snap",
+  "t": 47.1,
+  "dur": 3.43,
+  "line": "Two guards grabbed a lamp post. It snapped in half.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 20 %, shake"
+ },
+ {
+  "n": 16,
+  "id": "16_reframe",
+  "t": 50.53,
+  "dur": 5.47,
+  "line": "Wait. Those grey clouds weren't water. They were lost things, pulled too high to drop.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 17,
+  "id": "17_chain_clank",
+  "t": 56,
+  "dur": 5.63,
+  "line": "I clipped my heavy chain to Cole's belt and slammed my padlock onto the grate. Clank!",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, whip-in, push-in 34 %, shake"
+ },
+ {
+  "n": 18,
+  "id": "18_up_up_up",
+  "t": 61.63,
+  "dur": 3.47,
+  "line": "Up, up, up the wind pulled us. I held tight.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "medium, push-in 22 %, shake"
+ },
+ {
+  "n": 19,
+  "id": "19_town_staring",
+  "t": 65.1,
+  "dur": 6.57,
+  "line": "Slowly, the humming stopped, and Cole dropped onto the cobbles. The whole town stood staring.",
+  "look": "DUSK_MAGENTA",
+  "set": "waterStreet",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 20,
+  "id": "20_coda",
+  "t": 71.67,
+  "dur": 5.37,
+  "line": "Now nobody laughs at my pockets. And Cole still asks me to hold his lunchbox.",
+  "look": "PEACH_HIGHKEY",
+  "set": "waterStreet",
+  "camera": "medium, whip-in, push-in 31 %"
+ }
+]

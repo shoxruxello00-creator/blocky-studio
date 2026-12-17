@@ -1,0 +1,4182 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "audio": "audio/pyramid-5min.wav",
+  "names": [
+    "Brad",
+    "Khufu",
+    "Nuri",
+    "Nile",
+    "Royal",
+    "Architect"
+  ],
+  "sfx": [
+    "Flash",
+    "Click"
+  ],
+  "endHoldFrames": 32,
+  "shots": [
+    {
+      "id": "01_open_aerial",
+      "cue": 0,
+      "actors": [],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0,
+              42,
+              46
+            ],
+            "target": [
+              0,
+              4,
+              -18
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              5,
+              32,
+              34
+            ],
+            "target": [
+              0,
+              4,
+              -18
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "riser",
+          "word": 12,
+          "lead": 1.84,
+          "gain": -3
+        }
+      ],
+      "set": "aerialKingdoms",
+      "look": "DAY_SUN",
+      "lookOverrides": {
+        "fog": {
+          "color": "#e6d2aa",
+          "density": 0.0005
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          0,
+          -20
+        ],
+        "extent": 85
+      }
+    },
+    {
+      "id": "02_khufu_deadline",
+      "cue": 17,
+      "sound": "whoosh",
+      "actors": [
+        {
+          "character": "khufu",
+          "pos": [
+            -1.5,
+            -4
+          ],
+          "yaw": 20,
+          "faces": [
+            {
+              "f": 0,
+              "v": "angryTalk"
+            },
+            {
+              "word": 24,
+              "v": "smug"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "pointUp",
+              "word": 22
+            }
+          ],
+          "talk": [
+            20,
+            29
+          ]
+        },
+        {
+          "character": "narrator",
+          "pos": [
+            2.0,
+            -4
+          ],
+          "yaw": -25,
+          "faces": [
+            {
+              "f": 0,
+              "v": "nervous"
+            },
+            {
+              "word": 25,
+              "v": "worried"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "shrugOut",
+              "word": 25
+            }
+          ],
+          "look": [
+            -0.04,
+            0
+          ]
+        }
+      ],
+      "crowds": [
+        {
+          "palette": "fire",
+          "count": 28,
+          "area": [
+            -12,
+            -24,
+            12,
+            -10
+          ],
+          "facing": 0,
+          "mood": "calm",
+          "seed": 1
+        }
+      ],
+      "camera": {
+        "fov": 45,
+        "keys": [
+          {
+            "f": -4,
+            "pos": [
+              -9,
+              4.5,
+              9.2
+            ],
+            "target": [
+              -6,
+              3.9,
+              -4
+            ]
+          },
+          {
+            "f": 4,
+            "pos": [
+              0,
+              4.3,
+              7.2
+            ],
+            "target": [
+              0,
+              3.9,
+              -4
+            ],
+            "ease": "easeOutCubic"
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.0,
+              4.3,
+              4.960000000000001
+            ],
+            "target": [
+              0,
+              3.9,
+              -4
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "whoosh_air",
+          "at": 0,
+          "gain": -2
+        }
+      ],
+      "set": "fireCourtyard",
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "fog": {
+          "color": "#d8a888",
+          "density": 0.0028
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -6
+        ],
+        "extent": 34
+      }
+    },
+    {
+      "id": "03_science_fair",
+      "cue": 30,
+      "sound": "hit",
+      "actors": [
+        {
+          "character": "narrator",
+          "pos": [
+            -1.8,
+            -3
+          ],
+          "yaw": 25,
+          "faces": [
+            {
+              "f": 0,
+              "v": "neutralTalk"
+            },
+            {
+              "word": 34,
+              "v": "smug"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "wave",
+              "word": 32
+            }
+          ],
+          "talk": [
+            30,
+            36
+          ]
+        },
+        {
+          "character": "brad",
+          "pos": [
+            1.8,
+            -3
+          ],
+          "yaw": -25,
+          "faces": [
+            {
+              "f": 0,
+              "v": "bigHappy"
+            },
+            {
+              "word": 35,
+              "v": "laugh"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "word": 33
+            }
+          ],
+          "look": [
+            -0.04,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 42,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0,
+              4.3,
+              6.2
+            ],
+            "target": [
+              0,
+              3.9,
+              -3
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.0,
+              4.3,
+              4.5440000000000005
+            ],
+            "target": [
+              0,
+              3.9,
+              -3
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "transition",
+          "at": 0,
+          "gain": -2
+        }
+      ],
+      "set": "kitchen",
+      "setParams": {
+        "chairs": []
+      },
+      "look": "INTERIOR_NEUTRAL",
+      "lookOverrides": {
+        "fog": {
+          "color": "#d5dce6",
+          "density": 0.0018
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -2
+        ],
+        "extent": 18
+      }
+    },
+    {
+      "id": "04_red_button",
+      "cue": 37,
+      "actors": [
+        {
+          "character": "brad",
+          "pos": [
+            0.5,
+            -3
+          ],
+          "yaw": -10,
+          "faces": [
+            {
+              "f": 0,
+              "v": "smug"
+            },
+            {
+              "word": 58,
+              "v": "bigHappy"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "pointUp",
+              "word": 52
+            }
+          ],
+          "talk": [
+            37,
+            64
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 38,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              -0.30000000000000004,
+              4.7,
+              3.5
+            ],
+            "target": [
+              0.5,
+              4.65,
+              -3
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              -0.244,
+              4.7,
+              3.045
+            ],
+            "target": [
+              0.5,
+              4.65,
+              -3
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "clock_tick",
+          "word": 49,
+          "dur": 2.5,
+          "gain": -4
+        },
+        {
+          "type": "click",
+          "word": 62,
+          "gain": 0
+        }
+      ],
+      "set": "kitchen",
+      "setParams": {
+        "chairs": []
+      },
+      "look": "INTERIOR_NEUTRAL",
+      "lookOverrides": {
+        "fog": {
+          "color": "#d5dce6",
+          "density": 0.0018
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -2
+        ],
+        "extent": 18
+      }
+    },
+    {
+      "id": "05_flash_desert",
+      "cue": 65,
+      "sound": "whoosh",
+      "actors": [
+        {
+          "character": "narrator",
+          "pos": [
+            0,
+            -4
+          ],
+          "yaw": 0,
+          "faces": [
+            {
+              "f": 0,
+              "v": "hollowShock"
+            },
+            {
+              "word": 78,
+              "v": "nervous"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "armsUp",
+              "at": 0
+            }
+          ],
+          "talk": [
+            65,
+            83
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "embers",
+          "count": 120,
+          "box": [
+            24,
+            16,
+            24
+          ],
+          "centre": [
+            0,
+            6,
+            -4
+          ],
+          "size": 0.18
+        }
+      ],
+      "camera": {
+        "fov": 45,
+        "keys": [
+          {
+            "f": -4,
+            "pos": [
+              -9,
+              4.5,
+              9.2
+            ],
+            "target": [
+              -6,
+              3.9,
+              -4
+            ]
+          },
+          {
+            "f": 4,
+            "pos": [
+              0,
+              4.3,
+              7.2
+            ],
+            "target": [
+              0,
+              3.9,
+              -4
+            ],
+            "ease": "easeOutCubic"
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.0,
+              4.3,
+              4.5120000000000005
+            ],
+            "target": [
+              0,
+              3.9,
+              -4
+            ],
+            "ease": "linear"
+          }
+        ],
+        "shake": [
+          {
+            "f0": 0,
+            "f1": 18,
+            "ampDeg": [
+              0.15,
+              0.5
+            ],
+            "decay": 0.74
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "riser_burst",
+          "at": 0,
+          "gain": -2
+        },
+        {
+          "type": "whoosh_air",
+          "at": 0,
+          "gain": -1
+        }
+      ],
+      "set": "tabletPlaza",
+      "look": "DAY_SUN",
+      "lookOverrides": {
+        "fog": {
+          "color": "#ecdab8",
+          "density": 0.0028
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -4
+        ],
+        "extent": 32
+      }
+    },
+    {
+      "id": "06_two_hundred_men",
+      "cue": 84,
+      "actors": [
+        {
+          "character": "narrator",
+          "pos": [
+            0,
+            -3.5
+          ],
+          "yaw": 0,
+          "faces": [
+            {
+              "f": 0,
+              "v": "worried"
+            },
+            {
+              "word": 89,
+              "v": "blank"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "rest",
+              "at": 0
+            }
+          ],
+          "talk": [
+            84,
+            92
+          ]
+        }
+      ],
+      "crowds": [
+        {
+          "palette": "fire",
+          "count": 40,
+          "area": [
+            -14,
+            -22,
+            14,
+            -8
+          ],
+          "facing": 0,
+          "mood": "stunned",
+          "seed": 4
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0,
+              8.5,
+              11
+            ],
+            "target": [
+              0,
+              3.6,
+              -6
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0,
+              6.5,
+              8.5
+            ],
+            "target": [
+              0,
+              3.6,
+              -6
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "pop_soft_in",
+          "at": 0,
+          "gain": -2
+        }
+      ],
+      "set": "tabletPlaza",
+      "look": "DAY_SUN",
+      "lookOverrides": {
+        "fog": {
+          "color": "#ecdab8",
+          "density": 0.0028
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -4
+        ],
+        "extent": 32
+      }
+    },
+    {
+      "id": "07_nuri_asks",
+      "cue": 93,
+      "actors": [
+        {
+          "character": "nuri",
+          "pos": [
+            -1.6,
+            -4
+          ],
+          "yaw": 25,
+          "faces": [
+            {
+              "f": 0,
+              "v": "angryTalk"
+            },
+            {
+              "word": 103,
+              "v": "smug"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "pointUp",
+              "word": 98
+            }
+          ],
+          "talk": [
+            103,
+            108
+          ]
+        },
+        {
+          "character": "narrator",
+          "pos": [
+            1.8,
+            -4
+          ],
+          "yaw": -25,
+          "faces": [
+            {
+              "f": 0,
+              "v": "nervous"
+            },
+            {
+              "word": 105,
+              "v": "worried"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "rest",
+              "at": 0
+            }
+          ],
+          "look": [
+            -0.04,
+            0
+          ]
+        }
+      ],
+      "crowds": [
+        {
+          "palette": "fire",
+          "count": 20,
+          "area": [
+            -12,
+            -20,
+            12,
+            -10
+          ],
+          "facing": 0,
+          "mood": "calm",
+          "spears": 0.5,
+          "seed": 6
+        }
+      ],
+      "camera": {
+        "fov": 45,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0,
+              4.3,
+              7.0
+            ],
+            "target": [
+              0,
+              3.9,
+              -4
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.0,
+              4.3,
+              4.8
+            ],
+            "target": [
+              0,
+              3.9,
+              -4
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "pop_b",
+          "word": 98,
+          "gain": -2
+        }
+      ],
+      "set": "tabletPlaza",
+      "look": "DAY_SUN",
+      "lookOverrides": {
+        "fog": {
+          "color": "#ecdab8",
+          "density": 0.0028
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -4
+        ],
+        "extent": 32
+      }
+    },
+    {
+      "id": "08_guards_ruler",
+      "cue": 109,
+      "actors": [
+        {
+          "character": "narrator",
+          "pos": [
+            0,
+            -4
+          ],
+          "yaw": 0,
+          "faces": [
+            {
+              "f": 0,
+              "v": "nervous"
+            },
+            {
+              "word": 123,
+              "v": "smug"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "handUpQuick",
+              "word": 123
+            }
+          ],
+          "talk": [
+            109,
+            133
+          ]
+        }
+      ],
+      "crowds": [
+        {
+          "palette": "fire",
+          "count": 24,
+          "area": [
+            -12,
+            -18,
+            12,
+            -9
+          ],
+          "facing": 0,
+          "mood": "calm",
+          "spears": 0.6,
+          "seed": 7
+        }
+      ],
+      "camera": {
+        "fov": 38,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0.9,
+              4.7,
+              2.8
+            ],
+            "target": [
+              0,
+              4.65,
+              -4
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.837,
+              4.7,
+              2.324
+            ],
+            "target": [
+              0,
+              4.65,
+              -4
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "click",
+          "word": 123,
+          "gain": 0
+        }
+      ],
+      "set": "tabletPlaza",
+      "look": "DAY_SUN",
+      "lookOverrides": {
+        "fog": {
+          "color": "#ecdab8",
+          "density": 0.0028
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -4
+        ],
+        "extent": 32
+      }
+    },
+    {
+      "id": "09_walk_to_khufu",
+      "cue": 134,
+      "sound": "whoosh",
+      "actors": [
+        {
+          "character": "nuri",
+          "pos": [
+            -3.0,
+            -5
+          ],
+          "yaw": 75,
+          "faces": [
+            {
+              "f": 0,
+              "v": "angryTalk"
+            },
+            {
+              "word": 140,
+              "v": "neutralTalk"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "walk",
+              "at": -100
+            }
+          ],
+          "to": [
+            2.5,
+            -5
+          ]
+        },
+        {
+          "character": "narrator",
+          "pos": [
+            -4.5,
+            -5.5
+          ],
+          "yaw": 75,
+          "faces": [
+            {
+              "f": 0,
+              "v": "nervous"
+            },
+            {
+              "word": 142,
+              "v": "worried"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "walk",
+              "at": -100
+            }
+          ],
+          "to": [
+            1.0,
+            -5.5
+          ]
+        }
+      ],
+      "crowds": [
+        {
+          "palette": "fire",
+          "count": 30,
+          "area": [
+            -14,
+            -26,
+            14,
+            -12
+          ],
+          "facing": 0,
+          "mood": "calm",
+          "spears": 0.3,
+          "seed": 9
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              -3.0,
+              4.4,
+              7.5
+            ],
+            "target": [
+              -3.0,
+              3.8,
+              -5
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              2.0,
+              4.4,
+              7.2
+            ],
+            "target": [
+              2.0,
+              3.8,
+              -5
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "transition",
+          "at": 0,
+          "gain": -2
+        }
+      ],
+      "set": "fireCourtyard",
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "fog": {
+          "color": "#d8a888",
+          "density": 0.0028
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -6
+        ],
+        "extent": 34
+      }
+    },
+    {
+      "id": "10_khufu_tomb",
+      "cue": 148,
+      "actors": [
+        {
+          "character": "khufu",
+          "pos": [
+            -1.4,
+            -4
+          ],
+          "yaw": 20,
+          "faces": [
+            {
+              "f": 0,
+              "v": "angryFrown"
+            },
+            {
+              "word": 157,
+              "v": "angryTalk"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "shrugOut",
+              "word": 152
+            },
+            {
+              "clip": "castForward",
+              "word": 160
+            }
+          ],
+          "talk": [
+            148,
+            171
+          ]
+        },
+        {
+          "character": "narrator",
+          "pos": [
+            2.0,
+            -4
+          ],
+          "yaw": -25,
+          "faces": [
+            {
+              "f": 0,
+              "v": "worried"
+            },
+            {
+              "word": 164,
+              "v": "blank"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "rest",
+              "at": 0
+            }
+          ],
+          "look": [
+            -0.04,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 45,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0,
+              4.3,
+              7.2
+            ],
+            "target": [
+              0,
+              3.9,
+              -4
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.0,
+              4.3,
+              4.960000000000001
+            ],
+            "target": [
+              0,
+              3.9,
+              -4
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "pop_c",
+          "word": 157,
+          "gain": -2
+        }
+      ],
+      "set": "fireCourtyard",
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "fog": {
+          "color": "#d8a888",
+          "density": 0.0028
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -6
+        ],
+        "extent": 34
+      }
+    },
+    {
+      "id": "11_toy_blocks",
+      "cue": 172,
+      "actors": [
+        {
+          "character": "narrator",
+          "pos": [
+            0,
+            -4
+          ],
+          "yaw": 0,
+          "faces": [
+            {
+              "f": 0,
+              "v": "nervous"
+            },
+            {
+              "word": 184,
+              "v": "neutralTalk"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "word": 185
+            }
+          ],
+          "talk": [
+            172,
+            209
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 38,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              -0.8,
+              4.7,
+              2.8
+            ],
+            "target": [
+              0,
+              4.65,
+              -4
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              -0.744,
+              4.7,
+              2.324
+            ],
+            "target": [
+              0,
+              4.65,
+              -4
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "loading_anim",
+          "word": 185,
+          "dur": 3.5,
+          "gain": -4
+        },
+        {
+          "type": "pop_soft_in",
+          "word": 201,
+          "gain": 0
+        }
+      ],
+      "set": "fireCourtyard",
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "fog": {
+          "color": "#d8a888",
+          "density": 0.0028
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -6
+        ],
+        "extent": 34
+      }
+    },
+    {
+      "id": "12_big_triangle",
+      "cue": 210,
+      "actors": [
+        {
+          "character": "khufu",
+          "pos": [
+            -1.6,
+            -4
+          ],
+          "yaw": 25,
+          "faces": [
+            {
+              "f": 0,
+              "v": "blank"
+            },
+            {
+              "word": 225,
+              "v": "bigHappy"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "pointUp",
+              "word": 225
+            }
+          ],
+          "talk": [
+            210,
+            233
+          ]
+        },
+        {
+          "character": "narrator",
+          "pos": [
+            1.8,
+            -4
+          ],
+          "yaw": -25,
+          "faces": [
+            {
+              "f": 0,
+              "v": "nervous"
+            },
+            {
+              "word": 229,
+              "v": "hollowShock"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "rest",
+              "at": 0
+            }
+          ],
+          "look": [
+            -0.04,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 45,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0,
+              4.3,
+              7.0
+            ],
+            "target": [
+              0,
+              3.9,
+              -4
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.0,
+              4.3,
+              4.58
+            ],
+            "target": [
+              0,
+              3.9,
+              -4
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "bell_pop",
+          "word": 220,
+          "gain": 0
+        },
+        {
+          "type": "riser",
+          "word": 225,
+          "lead": 1.84,
+          "gain": -3
+        }
+      ],
+      "set": "fireCourtyard",
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "fog": {
+          "color": "#d8a888",
+          "density": 0.0028
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -6
+        ],
+        "extent": 34
+      }
+    },
+    {
+      "id": "13_forty_joke",
+      "cue": 234,
+      "actors": [
+        {
+          "character": "narrator",
+          "pos": [
+            -1.4,
+            -4
+          ],
+          "yaw": 20,
+          "faces": [
+            {
+              "f": 0,
+              "v": "worried"
+            },
+            {
+              "word": 244,
+              "v": "deadpan"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "shrugOut",
+              "word": 236
+            }
+          ],
+          "talk": [
+            234,
+            247
+          ]
+        },
+        {
+          "character": "khufu",
+          "pos": [
+            1.8,
+            -4
+          ],
+          "yaw": -20,
+          "faces": [
+            {
+              "f": 0,
+              "v": "laugh"
+            },
+            {
+              "word": 243,
+              "v": "bigHappy"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "cheerLoop",
+              "word": 242
+            }
+          ],
+          "look": [
+            -0.04,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 45,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0,
+              4.3,
+              6.8
+            ],
+            "target": [
+              0,
+              3.9,
+              -4
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.0,
+              4.3,
+              4.856
+            ],
+            "target": [
+              0,
+              3.9,
+              -4
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "pop_b",
+          "word": 242,
+          "gain": -1
+        }
+      ],
+      "set": "fireCourtyard",
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "fog": {
+          "color": "#d8a888",
+          "density": 0.0028
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -6
+        ],
+        "extent": 34
+      }
+    },
+    {
+      "id": "14_day_one_sand",
+      "cue": 248,
+      "sound": "whoosh",
+      "actors": [
+        {
+          "character": "worker",
+          "pos": [
+            -2.5,
+            -5
+          ],
+          "yaw": 45,
+          "faces": [
+            {
+              "f": 0,
+              "v": "grittedAngry"
+            },
+            {
+              "word": 262,
+              "v": "angryFrown"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "reachForward",
+              "at": 0
+            }
+          ],
+          "look": [
+            0.04,
+            0
+          ]
+        },
+        {
+          "character": "guard",
+          "pos": [
+            1.5,
+            -5
+          ],
+          "yaw": -35,
+          "faces": [
+            {
+              "f": 0,
+              "v": "angryTalk"
+            },
+            {
+              "word": 264,
+              "v": "grittedAngry"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "pointUp",
+              "word": 262
+            }
+          ],
+          "look": [
+            -0.04,
+            0
+          ]
+        }
+      ],
+      "crowds": [
+        {
+          "palette": "fire",
+          "count": 32,
+          "area": [
+            -10,
+            -32,
+            10,
+            -12
+          ],
+          "facing": 0,
+          "mood": "worried",
+          "walk": 0.4,
+          "seed": 12
+        }
+      ],
+      "vfx": [
+        {
+          "type": "steam",
+          "count": 16,
+          "box": [
+            18,
+            4,
+            14
+          ],
+          "centre": [
+            0,
+            2,
+            -14
+          ],
+          "size": 0.7
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0,
+              5.2,
+              9.0
+            ],
+            "target": [
+              -0.5,
+              3.6,
+              -5
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0,
+              4.4,
+              7.2
+            ],
+            "target": [
+              -0.5,
+              3.6,
+              -5
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "transition",
+          "at": 0,
+          "gain": -2
+        },
+        {
+          "type": "hiss",
+          "word": 265,
+          "gain": -3
+        }
+      ],
+      "set": "fireStreet",
+      "setParams": {
+        "houses": {
+          "sides": [
+            "left",
+            "right"
+          ],
+          "rightX": 20,
+          "rightZ0": -2
+        }
+      },
+      "look": "DAY_SUN",
+      "lookOverrides": {
+        "fog": {
+          "color": "#e8d4b0",
+          "density": 0.003
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -6
+        ],
+        "extent": 34
+      }
+    },
+    {
+      "id": "15_kick_log",
+      "cue": 268,
+      "actors": [
+        {
+          "character": "narrator",
+          "pos": [
+            0,
+            -4.5
+          ],
+          "yaw": 10,
+          "faces": [
+            {
+              "f": 0,
+              "v": "deadpan"
+            },
+            {
+              "word": 276,
+              "v": "neutralTalk"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "castForward",
+              "word": 274
+            }
+          ],
+          "talk": [
+            268,
+            293
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 45,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0,
+              4.3,
+              7.2
+            ],
+            "target": [
+              0,
+              3.9,
+              -4.5
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.0,
+              4.3,
+              4.626
+            ],
+            "target": [
+              0,
+              3.9,
+              -4.5
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "whoosh_quick",
+          "word": 274,
+          "gain": 0
+        },
+        {
+          "type": "pop_soft",
+          "word": 285,
+          "gain": 0
+        }
+      ],
+      "set": "fireStreet",
+      "setParams": {
+        "houses": {
+          "sides": [
+            "left",
+            "right"
+          ],
+          "rightX": 20,
+          "rightZ0": -2
+        }
+      },
+      "look": "DAY_SUN",
+      "lookOverrides": {
+        "fog": {
+          "color": "#e8d4b0",
+          "density": 0.003
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -6
+        ],
+        "extent": 34
+      }
+    },
+    {
+      "id": "16_rollers_invented",
+      "cue": 294,
+      "actors": [
+        {
+          "character": "worker",
+          "pos": [
+            -2.2,
+            -4.5
+          ],
+          "yaw": 25,
+          "faces": [
+            {
+              "f": 0,
+              "v": "blank"
+            },
+            {
+              "word": 311,
+              "v": "bigHappy"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "handUpQuick",
+              "word": 294
+            }
+          ],
+          "talk": [
+            294,
+            305
+          ]
+        },
+        {
+          "character": "nuri",
+          "pos": [
+            1.8,
+            -4.5
+          ],
+          "yaw": -25,
+          "faces": [
+            {
+              "f": 0,
+              "v": "hollowShock"
+            },
+            {
+              "word": 317,
+              "v": "smug"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "pointUp",
+              "word": 317
+            }
+          ],
+          "talk": [
+            317,
+            324
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 45,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0,
+              4.3,
+              7.0
+            ],
+            "target": [
+              0,
+              3.9,
+              -4.5
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.0,
+              4.3,
+              4.699999999999999
+            ],
+            "target": [
+              0,
+              3.9,
+              -4.5
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "bell_pop",
+          "word": 311,
+          "gain": 0
+        }
+      ],
+      "set": "fireStreet",
+      "setParams": {
+        "houses": {
+          "sides": [
+            "left",
+            "right"
+          ],
+          "rightX": 20,
+          "rightZ0": -2
+        }
+      },
+      "look": "DAY_SUN",
+      "lookOverrides": {
+        "fog": {
+          "color": "#e8d4b0",
+          "density": 0.003
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -6
+        ],
+        "extent": 34
+      }
+    },
+    {
+      "id": "17_sit_down",
+      "cue": 325,
+      "actors": [
+        {
+          "character": "narrator",
+          "pos": [
+            -1.2,
+            -4
+          ],
+          "yaw": 15,
+          "faces": [
+            {
+              "f": 0,
+              "v": "deadpan"
+            },
+            {
+              "word": 331,
+              "v": "worried"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "shrugOut",
+              "word": 326
+            }
+          ],
+          "talk": [
+            325,
+            336
+          ]
+        },
+        {
+          "character": "nuri",
+          "pos": [
+            2.0,
+            -4
+          ],
+          "yaw": -25,
+          "faces": [
+            {
+              "f": 0,
+              "v": "smug"
+            },
+            {
+              "word": 333,
+              "v": "happyArcs"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "word": 333
+            }
+          ],
+          "look": [
+            -0.04,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 38,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0.0,
+              4.7,
+              2.8
+            ],
+            "target": [
+              -1.2,
+              4.65,
+              -4
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              -0.08400000000000007,
+              4.7,
+              2.324
+            ],
+            "target": [
+              -1.2,
+              4.65,
+              -4
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "click",
+          "word": 333,
+          "gain": 0
+        }
+      ],
+      "set": "fireStreet",
+      "setParams": {
+        "houses": {
+          "sides": [
+            "left",
+            "right"
+          ],
+          "rightX": 20,
+          "rightZ0": -2
+        }
+      },
+      "look": "DAY_SUN",
+      "lookOverrides": {
+        "fog": {
+          "color": "#e8d4b0",
+          "density": 0.003
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -6
+        ],
+        "extent": 34
+      }
+    },
+    {
+      "id": "18_crooked_base",
+      "cue": 337,
+      "sound": "hit",
+      "actors": [
+        {
+          "character": "nuri",
+          "pos": [
+            -1.5,
+            -4
+          ],
+          "yaw": 20,
+          "faces": [
+            {
+              "f": 0,
+              "v": "worried"
+            },
+            {
+              "word": 344,
+              "v": "angryFrown"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "pointUp",
+              "word": 344
+            }
+          ],
+          "talk": [
+            344,
+            356
+          ]
+        },
+        {
+          "character": "narrator",
+          "pos": [
+            1.8,
+            -4
+          ],
+          "yaw": -25,
+          "faces": [
+            {
+              "f": 0,
+              "v": "nervous"
+            },
+            {
+              "word": 357,
+              "v": "hollowShock"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "rest",
+              "at": 0
+            }
+          ],
+          "look": [
+            -0.04,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 45,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0,
+              4.3,
+              7.2
+            ],
+            "target": [
+              0,
+              3.9,
+              -4
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.0,
+              4.3,
+              4.736000000000001
+            ],
+            "target": [
+              0,
+              3.9,
+              -4
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "transition",
+          "at": 0,
+          "gain": -2
+        },
+        {
+          "type": "riser_fear",
+          "word": 357,
+          "lead": 1.5,
+          "gain": -3
+        }
+      ],
+      "set": "fireCourtyard",
+      "look": "DUSK_MAGENTA",
+      "lookOverrides": {
+        "fog": {
+          "color": "#a88296",
+          "density": 0.0032
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -6
+        ],
+        "extent": 34
+      }
+    },
+    {
+      "id": "19_ruler_leans",
+      "cue": 357,
+      "actors": [
+        {
+          "character": "narrator",
+          "pos": [
+            0,
+            -4
+          ],
+          "yaw": 0,
+          "faces": [
+            {
+              "f": 0,
+              "v": "hollowShock"
+            },
+            {
+              "word": 366,
+              "v": "worried"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "armsUp",
+              "word": 366
+            }
+          ],
+          "talk": [
+            357,
+            370
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 38,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0.8,
+              4.7,
+              2.8
+            ],
+            "target": [
+              0,
+              4.65,
+              -4
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.744,
+              4.7,
+              2.324
+            ],
+            "target": [
+              0,
+              4.65,
+              -4
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "pop_c",
+          "word": 366,
+          "gain": -1
+        }
+      ],
+      "set": "fireCourtyard",
+      "look": "DUSK_MAGENTA",
+      "lookOverrides": {
+        "fog": {
+          "color": "#a88296",
+          "density": 0.0032
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -6
+        ],
+        "extent": 34
+      }
+    },
+    {
+      "id": "20_dig_trenches",
+      "cue": 371,
+      "sound": "whoosh",
+      "actors": [
+        {
+          "character": "narrator",
+          "pos": [
+            -1.6,
+            -4.5
+          ],
+          "yaw": 25,
+          "faces": [
+            {
+              "f": 0,
+              "v": "nervous"
+            },
+            {
+              "word": 390,
+              "v": "smug"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "castForward",
+              "word": 378
+            }
+          ],
+          "talk": [
+            371,
+            403
+          ]
+        },
+        {
+          "character": "worker",
+          "pos": [
+            2.0,
+            -4.5
+          ],
+          "yaw": -25,
+          "faces": [
+            {
+              "f": 0,
+              "v": "worried"
+            },
+            {
+              "word": 385,
+              "v": "neutralTalk"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "reachForward",
+              "word": 378
+            }
+          ],
+          "look": [
+            -0.04,
+            0
+          ]
+        }
+      ],
+      "crowds": [
+        {
+          "palette": "fire",
+          "count": 28,
+          "area": [
+            -12,
+            -24,
+            12,
+            -10
+          ],
+          "facing": 0,
+          "mood": "worried",
+          "walk": 0.5,
+          "seed": 18
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0,
+              7.5,
+              10.5
+            ],
+            "target": [
+              0,
+              3.6,
+              -5
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0,
+              5.5,
+              8.0
+            ],
+            "target": [
+              0,
+              3.6,
+              -5
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "splash",
+          "word": 384,
+          "gain": -2
+        }
+      ],
+      "set": "nightField",
+      "look": "NIGHT_EMBER",
+      "lookOverrides": {
+        "lights": {
+          "key": {
+            "color": "#ffd8c0",
+            "intensity": 3.4,
+            "from": [
+              -0.35,
+              0.6,
+              0.8
+            ],
+            "shadow": true
+          },
+          "hemi": {
+            "sky": "#54658c",
+            "ground": "#222638",
+            "intensity": 0.9
+          }
+        },
+        "fog": {
+          "color": "#262d42",
+          "density": 0.0035
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -4
+        ],
+        "extent": 36
+      }
+    },
+    {
+      "id": "21_water_level",
+      "cue": 404,
+      "actors": [
+        {
+          "character": "worker",
+          "pos": [
+            -1.5,
+            -4
+          ],
+          "yaw": 20,
+          "faces": [
+            {
+              "f": 0,
+              "v": "blank"
+            },
+            {
+              "word": 424,
+              "v": "bigHappy"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "pointUp",
+              "word": 424
+            }
+          ],
+          "talk": [
+            424,
+            434
+          ]
+        },
+        {
+          "character": "narrator",
+          "pos": [
+            1.8,
+            -4
+          ],
+          "yaw": -20,
+          "faces": [
+            {
+              "f": 0,
+              "v": "blank"
+            },
+            {
+              "word": 428,
+              "v": "smug"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "rest",
+              "at": 0
+            }
+          ],
+          "look": [
+            -0.04,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 45,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0,
+              4.3,
+              7.0
+            ],
+            "target": [
+              0,
+              3.9,
+              -4
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.0,
+              4.3,
+              4.8
+            ],
+            "target": [
+              0,
+              3.9,
+              -4
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "drip",
+          "word": 410,
+          "gain": 0
+        },
+        {
+          "type": "bell_pop",
+          "word": 424,
+          "gain": -1
+        }
+      ],
+      "set": "nightField",
+      "look": "NIGHT_EMBER",
+      "lookOverrides": {
+        "lights": {
+          "key": {
+            "color": "#ffd8c0",
+            "intensity": 3.4,
+            "from": [
+              -0.35,
+              0.6,
+              0.8
+            ],
+            "shadow": true
+          },
+          "hemi": {
+            "sky": "#54658c",
+            "ground": "#222638",
+            "intensity": 0.9
+          }
+        },
+        "fog": {
+          "color": "#262d42",
+          "density": 0.0035
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -4
+        ],
+        "extent": 36
+      }
+    },
+    {
+      "id": "22_sunrise_double_lunch",
+      "cue": 435,
+      "sound": "whoosh",
+      "actors": [
+        {
+          "character": "khufu",
+          "pos": [
+            -1.5,
+            -4
+          ],
+          "yaw": 20,
+          "faces": [
+            {
+              "f": 0,
+              "v": "smug"
+            },
+            {
+              "word": 449,
+              "v": "bigHappy"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "handUpQuick",
+              "word": 449
+            }
+          ],
+          "talk": [
+            449,
+            456
+          ]
+        },
+        {
+          "character": "narrator",
+          "pos": [
+            1.8,
+            -4
+          ],
+          "yaw": -20,
+          "faces": [
+            {
+              "f": 0,
+              "v": "nervous"
+            },
+            {
+              "word": 453,
+              "v": "bigHappy"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "shrugOut",
+              "word": 453
+            }
+          ],
+          "look": [
+            -0.04,
+            0
+          ]
+        }
+      ],
+      "crowds": [
+        {
+          "palette": "fire",
+          "count": 26,
+          "area": [
+            -12,
+            -22,
+            12,
+            -10
+          ],
+          "facing": 0,
+          "mood": "happyArcs",
+          "seed": 21
+        }
+      ],
+      "camera": {
+        "fov": 45,
+        "keys": [
+          {
+            "f": -4,
+            "pos": [
+              -9,
+              4.5,
+              9.2
+            ],
+            "target": [
+              -6,
+              3.9,
+              -4
+            ]
+          },
+          {
+            "f": 4,
+            "pos": [
+              0,
+              4.3,
+              7.2
+            ],
+            "target": [
+              0,
+              3.9,
+              -4
+            ],
+            "ease": "easeOutCubic"
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.0,
+              4.3,
+              4.960000000000001
+            ],
+            "target": [
+              0,
+              3.9,
+              -4
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "transition",
+          "at": 0,
+          "gain": -2
+        },
+        {
+          "type": "money",
+          "word": 449,
+          "gain": -1
+        }
+      ],
+      "set": "fireCourtyard",
+      "look": "PEACH_HIGHKEY",
+      "lookOverrides": {
+        "fog": {
+          "color": "#f4d6b8",
+          "density": 0.0028
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -6
+        ],
+        "extent": 34
+      }
+    },
+    {
+      "id": "23_month_eight_snap",
+      "cue": 457,
+      "sound": "hit",
+      "actors": [
+        {
+          "character": "worker",
+          "pos": [
+            -2.0,
+            -4.5
+          ],
+          "yaw": 25,
+          "faces": [
+            {
+              "f": 0,
+              "v": "scream"
+            },
+            {
+              "word": 475,
+              "v": "hollowShock"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "armsUp",
+              "at": 0
+            }
+          ],
+          "look": [
+            0,
+            -0.04
+          ]
+        },
+        {
+          "character": "narrator",
+          "pos": [
+            1.8,
+            -4.5
+          ],
+          "yaw": -20,
+          "faces": [
+            {
+              "f": 0,
+              "v": "hollowShock"
+            },
+            {
+              "word": 472,
+              "v": "scream"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "armsUp",
+              "word": 470
+            }
+          ],
+          "talk": [
+            457,
+            480
+          ]
+        }
+      ],
+      "crowds": [
+        {
+          "palette": "fire",
+          "count": 30,
+          "area": [
+            -10,
+            -28,
+            10,
+            -12
+          ],
+          "facing": 0,
+          "mood": "panic",
+          "walk": 0.5,
+          "run": true,
+          "seed": 25
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0,
+              2.2,
+              8.5
+            ],
+            "target": [
+              0,
+              4.4,
+              -4.5
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0,
+              2.6,
+              6.8
+            ],
+            "target": [
+              0,
+              4.6,
+              -4.5
+            ],
+            "ease": "linear"
+          }
+        ],
+        "shake": [
+          {
+            "f0": 35,
+            "f1": 65,
+            "ampDeg": [
+              0.18,
+              0.55
+            ],
+            "decay": 0.74
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "riser_fear",
+          "at": 0,
+          "lead": 1.0,
+          "gain": -3
+        },
+        {
+          "type": "thunder",
+          "word": 470,
+          "gain": -2
+        },
+        {
+          "type": "crowd_panic",
+          "at": 0,
+          "dur": "shot",
+          "gain": -6
+        }
+      ],
+      "set": "fireStreet",
+      "setParams": {
+        "houses": {
+          "sides": [
+            "left",
+            "right"
+          ],
+          "rightX": 20,
+          "rightZ0": -2
+        }
+      },
+      "look": "DAY_SUN",
+      "lookOverrides": {
+        "fog": {
+          "color": "#e8d4b0",
+          "density": 0.003
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -6
+        ],
+        "extent": 34
+      }
+    },
+    {
+      "id": "24_bucket_pulley",
+      "cue": 481,
+      "actors": [
+        {
+          "character": "narrator",
+          "pos": [
+            -1.4,
+            -4
+          ],
+          "yaw": 15,
+          "faces": [
+            {
+              "f": 0,
+              "v": "scream"
+            },
+            {
+              "word": 512,
+              "v": "nervous"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "castUpBoth",
+              "at": 0
+            }
+          ],
+          "talk": [
+            481,
+            511
+          ]
+        },
+        {
+          "character": "nuri",
+          "pos": [
+            2.0,
+            -4
+          ],
+          "yaw": -25,
+          "faces": [
+            {
+              "f": 0,
+              "v": "blank"
+            },
+            {
+              "word": 515,
+              "v": "bigHappy"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "pointUp",
+              "word": 515
+            }
+          ],
+          "talk": [
+            512,
+            520
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 45,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0,
+              4.3,
+              7.2
+            ],
+            "target": [
+              0,
+              3.9,
+              -4
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.0,
+              4.3,
+              4.736000000000001
+            ],
+            "target": [
+              0,
+              3.9,
+              -4
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "whoosh_air",
+          "word": 490,
+          "gain": 0
+        },
+        {
+          "type": "pop_b",
+          "word": 515,
+          "gain": -1
+        }
+      ],
+      "set": "fireStreet",
+      "setParams": {
+        "houses": {
+          "sides": [
+            "left",
+            "right"
+          ],
+          "rightX": 20,
+          "rightZ0": -2
+        }
+      },
+      "look": "DAY_SUN",
+      "lookOverrides": {
+        "fog": {
+          "color": "#e8d4b0",
+          "density": 0.003
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -6
+        ],
+        "extent": 34
+      }
+    },
+    {
+      "id": "25_lower_me",
+      "cue": 521,
+      "actors": [
+        {
+          "character": "narrator",
+          "pos": [
+            0,
+            -4
+          ],
+          "yaw": 0,
+          "faces": [
+            {
+              "f": 0,
+              "v": "deadpan"
+            },
+            {
+              "word": 532,
+              "v": "nervous"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "castUpBoth",
+              "at": 0
+            }
+          ],
+          "talk": [
+            521,
+            534
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 38,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0.9,
+              4.7,
+              2.8
+            ],
+            "target": [
+              0,
+              4.65,
+              -4
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.837,
+              4.7,
+              2.324
+            ],
+            "target": [
+              0,
+              4.65,
+              -4
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "click",
+          "word": 532,
+          "gain": 0
+        }
+      ],
+      "set": "fireStreet",
+      "setParams": {
+        "houses": {
+          "sides": [
+            "left",
+            "right"
+          ],
+          "rightX": 20,
+          "rightZ0": -2
+        }
+      },
+      "look": "DAY_SUN",
+      "lookOverrides": {
+        "fog": {
+          "color": "#e8d4b0",
+          "density": 0.003
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -6
+        ],
+        "extent": 34
+      }
+    },
+    {
+      "id": "26_gold_capstone",
+      "cue": 535,
+      "sound": "whoosh",
+      "actors": [
+        {
+          "character": "narrator",
+          "pos": [
+            0,
+            -4.5
+          ],
+          "yaw": 0,
+          "faces": [
+            {
+              "f": 0,
+              "v": "worried"
+            },
+            {
+              "word": 547,
+              "v": "nervous"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "walk",
+              "at": -100
+            }
+          ],
+          "talk": [
+            535,
+            558
+          ]
+        }
+      ],
+      "crowds": [
+        {
+          "palette": "fire",
+          "count": 42,
+          "area": [
+            -14,
+            -26,
+            14,
+            -10
+          ],
+          "facing": 0,
+          "mood": "calm",
+          "seed": 30
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0,
+              2.4,
+              9.0
+            ],
+            "target": [
+              0,
+              4.5,
+              -4.5
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0,
+              2.8,
+              7.2
+            ],
+            "target": [
+              0,
+              4.5,
+              -4.5
+            ],
+            "ease": "linear"
+          }
+        ],
+        "shake": [
+          {
+            "f0": 15,
+            "f1": 55,
+            "ampDeg": [
+              0.08,
+              0.35
+            ],
+            "mode": "alt",
+            "bursts": 2
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "transition",
+          "at": 0,
+          "gain": -2
+        },
+        {
+          "type": "riser",
+          "word": 553,
+          "lead": 1.84,
+          "gain": -3
+        }
+      ],
+      "set": "fireCourtyard",
+      "look": "DUSK_MAGENTA",
+      "lookOverrides": {
+        "fog": {
+          "color": "#a88296",
+          "density": 0.0032
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -6
+        ],
+        "extent": 34
+      }
+    },
+    {
+      "id": "27_khufu_calls",
+      "cue": 559,
+      "actors": [
+        {
+          "character": "khufu",
+          "pos": [
+            -1.5,
+            -4
+          ],
+          "yaw": 20,
+          "faces": [
+            {
+              "f": 0,
+              "v": "bigHappy"
+            },
+            {
+              "word": 564,
+              "v": "angryTalk"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "pointUp",
+              "word": 562
+            }
+          ],
+          "talk": [
+            559,
+            574
+          ]
+        },
+        {
+          "character": "narrator",
+          "pos": [
+            1.8,
+            -4
+          ],
+          "yaw": -20,
+          "faces": [
+            {
+              "f": 0,
+              "v": "nervous"
+            },
+            {
+              "word": 570,
+              "v": "hollowShock"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "rest",
+              "at": 0
+            }
+          ],
+          "look": [
+            -0.04,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 45,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0,
+              4.3,
+              7.0
+            ],
+            "target": [
+              0,
+              3.9,
+              -4
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.0,
+              4.3,
+              4.8
+            ],
+            "target": [
+              0,
+              3.9,
+              -4
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "pop_soft_in",
+          "word": 562,
+          "gain": -1
+        }
+      ],
+      "set": "fireCourtyard",
+      "look": "DUSK_MAGENTA",
+      "lookOverrides": {
+        "fog": {
+          "color": "#a88296",
+          "density": 0.0032
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -6
+        ],
+        "extent": 34
+      }
+    },
+    {
+      "id": "28_shoelace_trip",
+      "cue": 575,
+      "actors": [
+        {
+          "character": "narrator",
+          "pos": [
+            0,
+            -4
+          ],
+          "yaw": 0,
+          "faces": [
+            {
+              "f": 0,
+              "v": "scream"
+            },
+            {
+              "word": 598,
+              "v": "hollowShock"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "castForward",
+              "word": 582
+            }
+          ],
+          "talk": [
+            575,
+            609
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 45,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0,
+              4.3,
+              6.8
+            ],
+            "target": [
+              0,
+              3.9,
+              -4
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.0,
+              4.3,
+              4.1
+            ],
+            "target": [
+              0,
+              3.9,
+              -4
+            ],
+            "ease": "linear"
+          }
+        ],
+        "shake": [
+          {
+            "f0": 20,
+            "f1": 45,
+            "ampDeg": [
+              0.2,
+              0.6
+            ],
+            "decay": 0.72
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "whoosh_short",
+          "word": 582,
+          "gain": 0
+        },
+        {
+          "type": "riser_burst",
+          "word": 610,
+          "lead": 2.31,
+          "gain": -2
+        }
+      ],
+      "set": "fireCourtyard",
+      "look": "DUSK_MAGENTA",
+      "lookOverrides": {
+        "fog": {
+          "color": "#a88296",
+          "density": 0.0032
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -6
+        ],
+        "extent": 34
+      }
+    },
+    {
+      "id": "29_valley_cheers",
+      "cue": 610,
+      "sound": "hit",
+      "actors": [
+        {
+          "character": "nuri",
+          "pos": [
+            -1.5,
+            -4.5
+          ],
+          "yaw": 25,
+          "faces": [
+            {
+              "f": 0,
+              "v": "bigHappy"
+            },
+            {
+              "word": 625,
+              "v": "laugh"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "cheerLoop",
+              "at": 0
+            }
+          ],
+          "talk": [
+            621,
+            636
+          ]
+        },
+        {
+          "character": "narrator",
+          "pos": [
+            1.8,
+            -4.5
+          ],
+          "yaw": -20,
+          "faces": [
+            {
+              "f": 0,
+              "v": "blank"
+            },
+            {
+              "word": 620,
+              "v": "bigHappy"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "armsUp",
+              "word": 617
+            }
+          ],
+          "look": [
+            -0.04,
+            0
+          ]
+        }
+      ],
+      "crowds": [
+        {
+          "palette": "fire",
+          "count": 46,
+          "area": [
+            -14,
+            -26,
+            14,
+            -10
+          ],
+          "facing": 0,
+          "mood": "cheer",
+          "cheer": 0.7,
+          "seed": 33
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0,
+              7.5,
+              10.5
+            ],
+            "target": [
+              0,
+              3.8,
+              -5
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0,
+              5.2,
+              7.8
+            ],
+            "target": [
+              0,
+              3.8,
+              -5
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "crowd_cheer",
+          "at": 0,
+          "dur": "shot",
+          "gain": -3
+        },
+        {
+          "type": "bell_pop",
+          "at": 0,
+          "gain": 0
+        }
+      ],
+      "set": "fireCourtyard",
+      "look": "PEACH_HIGHKEY",
+      "lookOverrides": {
+        "fog": {
+          "color": "#f4d6b8",
+          "density": 0.0028
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -6
+        ],
+        "extent": 34
+      }
+    },
+    {
+      "id": "30_coil_sparks",
+      "cue": 637,
+      "actors": [
+        {
+          "character": "narrator",
+          "pos": [
+            0,
+            -4
+          ],
+          "yaw": 0,
+          "faces": [
+            {
+              "f": 0,
+              "v": "worried"
+            },
+            {
+              "word": 650,
+              "v": "scream"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "armsUp",
+              "word": 650
+            }
+          ],
+          "talk": [
+            637,
+            650
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "embers",
+          "count": 180,
+          "box": [
+            18,
+            14,
+            18
+          ],
+          "centre": [
+            0,
+            5,
+            -4
+          ],
+          "size": 0.22
+        }
+      ],
+      "camera": {
+        "fov": 38,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0.8,
+              4.7,
+              2.5999999999999996
+            ],
+            "target": [
+              0,
+              4.65,
+              -4
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.7360000000000001,
+              4.7,
+              2.072
+            ],
+            "target": [
+              0,
+              4.65,
+              -4
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "riser_burst",
+          "word": 650,
+          "lead": 1.8,
+          "gain": -1
+        }
+      ],
+      "set": "fireCourtyard",
+      "look": "PEACH_HIGHKEY",
+      "lookOverrides": {
+        "fog": {
+          "color": "#f4d6b8",
+          "density": 0.0028
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -6
+        ],
+        "extent": 34
+      }
+    },
+    {
+      "id": "31_back_science_fair",
+      "cue": 651,
+      "sound": "whoosh",
+      "actors": [
+        {
+          "character": "narrator",
+          "pos": [
+            -1.5,
+            -3
+          ],
+          "yaw": 20,
+          "faces": [
+            {
+              "f": 0,
+              "v": "blank"
+            },
+            {
+              "word": 669,
+              "v": "worried"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "rest",
+              "at": 0
+            }
+          ],
+          "talk": [
+            651,
+            668
+          ]
+        },
+        {
+          "character": "brad",
+          "pos": [
+            1.8,
+            -3
+          ],
+          "yaw": -25,
+          "faces": [
+            {
+              "f": 0,
+              "v": "bigHappy"
+            },
+            {
+              "word": 669,
+              "v": "smug"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "wave",
+              "word": 669
+            }
+          ],
+          "talk": [
+            669,
+            673
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 42,
+        "keys": [
+          {
+            "f": -4,
+            "pos": [
+              -9,
+              4.5,
+              8.2
+            ],
+            "target": [
+              -6,
+              3.9,
+              -3
+            ]
+          },
+          {
+            "f": 4,
+            "pos": [
+              0,
+              4.3,
+              6.2
+            ],
+            "target": [
+              0,
+              3.9,
+              -3
+            ],
+            "ease": "easeOutCubic"
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.0,
+              4.3,
+              4.5440000000000005
+            ],
+            "target": [
+              0,
+              3.9,
+              -3
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "transition",
+          "at": 0,
+          "gain": -2
+        },
+        {
+          "type": "whoosh_air",
+          "at": 0,
+          "gain": -1
+        }
+      ],
+      "set": "kitchen",
+      "setParams": {
+        "chairs": []
+      },
+      "look": "INTERIOR_NEUTRAL",
+      "lookOverrides": {
+        "fog": {
+          "color": "#d5dce6",
+          "density": 0.0018
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -2
+        ],
+        "extent": 18
+      }
+    },
+    {
+      "id": "32_gold_note",
+      "cue": 674,
+      "actors": [
+        {
+          "character": "narrator",
+          "pos": [
+            0,
+            -3
+          ],
+          "yaw": 0,
+          "faces": [
+            {
+              "f": 0,
+              "v": "blank"
+            },
+            {
+              "word": 696,
+              "v": "hollowShock"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "word": 683
+            }
+          ],
+          "talk": [
+            674,
+            713
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 38,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              -0.7,
+              4.7,
+              3.4000000000000004
+            ],
+            "target": [
+              0,
+              4.65,
+              -3
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              -0.6509999999999999,
+              4.7,
+              2.952
+            ],
+            "target": [
+              0,
+              4.65,
+              -3
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "money",
+          "word": 688,
+          "gain": -1
+        },
+        {
+          "type": "pop_c",
+          "word": 696,
+          "gain": -1
+        }
+      ],
+      "set": "kitchen",
+      "setParams": {
+        "chairs": []
+      },
+      "look": "INTERIOR_NEUTRAL",
+      "lookOverrides": {
+        "fog": {
+          "color": "#d5dce6",
+          "density": 0.0018
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -2
+        ],
+        "extent": 18
+      }
+    },
+    {
+      "id": "33_brad_clicks",
+      "cue": 714,
+      "actors": [
+        {
+          "character": "narrator",
+          "pos": [
+            -1.6,
+            -3
+          ],
+          "yaw": 25,
+          "faces": [
+            {
+              "f": 0,
+              "v": "angryTalk"
+            },
+            {
+              "word": 734,
+              "v": "scream"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "pointUp",
+              "word": 714
+            }
+          ],
+          "talk": [
+            714,
+            727
+          ]
+        },
+        {
+          "character": "brad",
+          "pos": [
+            1.8,
+            -3
+          ],
+          "yaw": -25,
+          "faces": [
+            {
+              "f": 0,
+              "v": "smug"
+            },
+            {
+              "word": 734,
+              "v": "laugh"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "handUpQuick",
+              "word": 734
+            }
+          ],
+          "look": [
+            -0.04,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 42,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0,
+              4.3,
+              6.0
+            ],
+            "target": [
+              0,
+              3.9,
+              -3
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.0,
+              4.3,
+              4.02
+            ],
+            "target": [
+              0,
+              3.9,
+              -3
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "click",
+          "word": 734,
+          "gain": 1
+        }
+      ],
+      "set": "kitchen",
+      "setParams": {
+        "chairs": []
+      },
+      "look": "INTERIOR_NEUTRAL",
+      "lookOverrides": {
+        "fog": {
+          "color": "#d5dce6",
+          "density": 0.0018
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -2
+        ],
+        "extent": 18
+      }
+    },
+    {
+      "id": "34_great_wall",
+      "cue": 735,
+      "sound": "hit",
+      "actors": [
+        {
+          "character": "general",
+          "pos": [
+            -1.5,
+            -4
+          ],
+          "yaw": 20,
+          "faces": [
+            {
+              "f": 0,
+              "v": "smug"
+            },
+            {
+              "word": 750,
+              "v": "bigHappy"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "pointUp",
+              "word": 750
+            }
+          ],
+          "talk": [
+            748,
+            760
+          ]
+        },
+        {
+          "character": "narrator",
+          "pos": [
+            1.8,
+            -4
+          ],
+          "yaw": -20,
+          "faces": [
+            {
+              "f": 0,
+              "v": "hollowShock"
+            },
+            {
+              "word": 755,
+              "v": "deadpan"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "rest",
+              "at": 0
+            }
+          ],
+          "look": [
+            -0.04,
+            0
+          ]
+        }
+      ],
+      "crowds": [
+        {
+          "palette": "water",
+          "count": 28,
+          "area": [
+            -12,
+            -22,
+            12,
+            -10
+          ],
+          "facing": 0,
+          "mood": "calm",
+          "seed": 40
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0,
+              4.6,
+              8.8
+            ],
+            "target": [
+              0,
+              3.8,
+              -4
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0,
+              4.2,
+              6.8
+            ],
+            "target": [
+              0,
+              3.8,
+              -4
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "transition",
+          "at": 0,
+          "gain": -2
+        },
+        {
+          "type": "whoosh_quick",
+          "at": 0,
+          "gain": -2
+        }
+      ],
+      "set": "waterCourtyard",
+      "look": "DAY_COOL",
+      "lookOverrides": {
+        "fog": {
+          "color": "#c8d8ee",
+          "density": 0.004
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -6
+        ],
+        "extent": 34
+      }
+    }
+  ]
+}

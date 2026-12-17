@@ -1,0 +1,3021 @@
+{
+  "audio": "audio/rain-upward.wav",
+  "names": [
+    "Toby",
+    "Cole",
+    "Anchor",
+    "Grandpa",
+    "Tuesday"
+  ],
+  "sfx": [
+    "Clank"
+  ],
+  "endHoldFrames": 32,
+  "shots": [
+    {
+      "id": "01_aerial_world",
+      "cue": 0,
+      "actors": [],
+      "vfx": [
+        {
+          "type": "rain",
+          "count": 260,
+          "box": [
+            120,
+            40,
+            120
+          ],
+          "centre": [
+            0,
+            18,
+            -20
+          ],
+          "speed": -18
+        },
+        {
+          "type": "steam",
+          "count": 25,
+          "box": [
+            80,
+            12,
+            80
+          ],
+          "centre": [
+            0,
+            26,
+            -20
+          ],
+          "size": 1.1
+        }
+      ],
+      "camera": {
+        "fov": 57,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0,
+              42,
+              46
+            ],
+            "target": [
+              0,
+              4,
+              -18
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              4,
+              34,
+              36
+            ],
+            "target": [
+              0,
+              4,
+              -18
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "rain_light",
+          "at": 0,
+          "dur": "shot",
+          "gain": -6
+        },
+        {
+          "type": "riser",
+          "word": 6,
+          "lead": 1.84,
+          "gain": -3
+        }
+      ],
+      "set": "aerialKingdoms",
+      "look": "DAY_SUN",
+      "lookOverrides": {
+        "fog": {
+          "color": "#b9d0ea",
+          "density": 0.0006
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          0,
+          -20
+        ],
+        "extent": 80
+      }
+    },
+    {
+      "id": "02_street_drop",
+      "cue": 9,
+      "sound": "whoosh",
+      "actors": [
+        {
+          "character": "toby",
+          "pos": [
+            -1.5,
+            -4
+          ],
+          "yaw": 15,
+          "faces": [
+            {
+              "f": 0,
+              "v": "neutralTalk"
+            },
+            {
+              "word": 13,
+              "v": "smug"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "pointUp",
+              "word": 11
+            }
+          ],
+          "talk": [
+            9,
+            16
+          ]
+        }
+      ],
+      "crowds": [
+        {
+          "palette": "water",
+          "count": 24,
+          "area": [
+            -9,
+            -35,
+            9,
+            -12
+          ],
+          "facing": 0,
+          "mood": "calm",
+          "walk": 0.4,
+          "bothWays": true,
+          "seed": 2
+        }
+      ],
+      "vfx": [
+        {
+          "type": "rain",
+          "count": 140,
+          "box": [
+            30,
+            20,
+            30
+          ],
+          "centre": [
+            0,
+            10,
+            -8
+          ],
+          "speed": -16
+        }
+      ],
+      "camera": {
+        "fov": 57,
+        "keys": [
+          {
+            "f": -4,
+            "pos": [
+              -6.8,
+              4.4,
+              9.5
+            ],
+            "target": [
+              -7.2,
+              3.8,
+              -4
+            ]
+          },
+          {
+            "f": 4,
+            "pos": [
+              1.2,
+              4.3,
+              7.5
+            ],
+            "target": [
+              -1.2,
+              3.9,
+              -4
+            ],
+            "ease": "easeOutCubic"
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.72,
+              4.3,
+              5.199999999999999
+            ],
+            "target": [
+              -1.2,
+              3.9,
+              -4
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "whoosh_air",
+          "at": 0,
+          "gain": -2
+        },
+        {
+          "type": "rain_light",
+          "at": 0,
+          "dur": "shot",
+          "gain": -7
+        },
+        {
+          "type": "drip",
+          "word": 12,
+          "gain": 0
+        }
+      ],
+      "set": "waterStreet",
+      "setParams": {
+        "houses": {
+          "sides": [
+            "left",
+            "right"
+          ],
+          "rightX": 20,
+          "rightZ0": -2
+        }
+      },
+      "look": "DAY_SUN",
+      "lookOverrides": {
+        "fog": {
+          "color": "#c6daf0",
+          "density": 0.0035
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -6
+        ],
+        "extent": 32
+      }
+    },
+    {
+      "id": "03_farmer_ties",
+      "cue": 17,
+      "actors": [
+        {
+          "character": "farmer",
+          "pos": [
+            -2.2,
+            -5
+          ],
+          "yaw": 25,
+          "faces": [
+            {
+              "f": 0,
+              "v": "worried"
+            },
+            {
+              "word": 19,
+              "v": "angryFrown"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "reachForward",
+              "word": 18
+            }
+          ],
+          "look": [
+            -0.03,
+            -0.02
+          ]
+        },
+        {
+          "character": "toby",
+          "pos": [
+            2.0,
+            -5.5
+          ],
+          "yaw": -20,
+          "faces": [
+            {
+              "f": 0,
+              "v": "deadpan"
+            },
+            {
+              "word": 20,
+              "v": "neutralTalk"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "shrugOut",
+              "word": 19
+            }
+          ],
+          "talk": [
+            17,
+            21
+          ]
+        }
+      ],
+      "crowds": [
+        {
+          "palette": "water",
+          "count": 18,
+          "area": [
+            -8,
+            -32,
+            8,
+            -14
+          ],
+          "facing": 0,
+          "mood": "calm",
+          "walk": 0.35,
+          "seed": 5
+        }
+      ],
+      "vfx": [
+        {
+          "type": "rain",
+          "count": 110,
+          "box": [
+            24,
+            16,
+            24
+          ],
+          "centre": [
+            0,
+            8,
+            -6
+          ],
+          "speed": -15
+        }
+      ],
+      "camera": {
+        "fov": 57,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0,
+              4.3,
+              7.8
+            ],
+            "target": [
+              0,
+              3.9,
+              -5.2
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.0,
+              4.3,
+              5.46
+            ],
+            "target": [
+              0,
+              3.9,
+              -5.2
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "pop_soft_in",
+          "at": 0,
+          "gain": -2
+        },
+        {
+          "type": "rain_light",
+          "at": 0,
+          "dur": "shot",
+          "gain": -7
+        }
+      ],
+      "set": "waterStreet",
+      "setParams": {
+        "houses": {
+          "sides": [
+            "left",
+            "right"
+          ],
+          "rightX": 20,
+          "rightZ0": -2
+        }
+      },
+      "look": "DAY_SUN",
+      "lookOverrides": {
+        "fog": {
+          "color": "#c6daf0",
+          "density": 0.0035
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -6
+        ],
+        "extent": 32
+      }
+    },
+    {
+      "id": "04_kids_boots",
+      "cue": 22,
+      "actors": [
+        {
+          "character": "cole",
+          "pos": [
+            -3.0,
+            -4
+          ],
+          "yaw": 40,
+          "faces": [
+            {
+              "f": 0,
+              "v": "happyArcs"
+            },
+            {
+              "word": 25,
+              "v": "smug"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "walk",
+              "at": -100
+            }
+          ],
+          "to": [
+            2.5,
+            -4
+          ]
+        }
+      ],
+      "crowds": [
+        {
+          "palette": "water",
+          "count": 20,
+          "area": [
+            -12,
+            -18,
+            12,
+            -9
+          ],
+          "facing": 0,
+          "mood": "calm",
+          "walk": 0.5,
+          "bothWays": true,
+          "seed": 8
+        }
+      ],
+      "vfx": [
+        {
+          "type": "rain",
+          "count": 90,
+          "box": [
+            24,
+            16,
+            24
+          ],
+          "centre": [
+            0,
+            8,
+            -6
+          ],
+          "speed": -14
+        }
+      ],
+      "camera": {
+        "fov": 57,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              -1.5,
+              4.1,
+              7.5
+            ],
+            "target": [
+              -2.5,
+              3.6,
+              -4
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              2.5,
+              4.1,
+              6.8
+            ],
+            "target": [
+              2.0,
+              3.6,
+              -4
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "pop_b",
+          "at": 0,
+          "gain": -2
+        },
+        {
+          "type": "rain_light",
+          "at": 0,
+          "dur": "shot",
+          "gain": -8
+        }
+      ],
+      "set": "tabletPlaza",
+      "look": "DAY_COOL",
+      "lookOverrides": {
+        "fog": {
+          "color": "#c4d7ed",
+          "density": 0.0035
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -4
+        ],
+        "extent": 28
+      }
+    },
+    {
+      "id": "05_one_rule",
+      "cue": 28,
+      "sound": "hit",
+      "actors": [
+        {
+          "character": "mayor",
+          "pos": [
+            -1.2,
+            -3.5
+          ],
+          "yaw": 10,
+          "faces": [
+            {
+              "f": 0,
+              "v": "angryTalk"
+            },
+            {
+              "word": 33,
+              "v": "angryFrown"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "pointUp",
+              "word": 31
+            },
+            {
+              "clip": "handUpQuick",
+              "word": 34
+            }
+          ],
+          "talk": [
+            28,
+            38
+          ],
+          "look": [
+            0,
+            0
+          ]
+        }
+      ],
+      "crowds": [
+        {
+          "palette": "water",
+          "count": 16,
+          "area": [
+            -10,
+            -16,
+            10,
+            -9
+          ],
+          "facing": 0,
+          "mood": "worried",
+          "seed": 11
+        }
+      ],
+      "camera": {
+        "fov": 57,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              1.0,
+              4.3,
+              6.5
+            ],
+            "target": [
+              -1.2,
+              3.9,
+              -3.5
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.516,
+              4.3,
+              4.3
+            ],
+            "target": [
+              -1.2,
+              3.9,
+              -3.5
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "transition",
+          "at": 0,
+          "gain": -2
+        },
+        {
+          "type": "click",
+          "word": 33,
+          "gain": 0
+        }
+      ],
+      "set": "tabletPlaza",
+      "look": "DAY_COOL",
+      "lookOverrides": {
+        "fog": {
+          "color": "#c4d7ed",
+          "density": 0.0035
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -4
+        ],
+        "extent": 28
+      }
+    },
+    {
+      "id": "06_weird_part",
+      "cue": 39,
+      "actors": [
+        {
+          "character": "toby",
+          "pos": [
+            0,
+            -4
+          ],
+          "yaw": 5,
+          "faces": [
+            {
+              "f": 0,
+              "v": "smug"
+            },
+            {
+              "word": 46,
+              "v": "worried"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "shrugOut",
+              "word": 42
+            }
+          ],
+          "talk": [
+            39,
+            51
+          ],
+          "look": [
+            0,
+            -0.05
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "steam",
+          "count": 30,
+          "box": [
+            24,
+            6,
+            18
+          ],
+          "centre": [
+            0,
+            14,
+            -8
+          ],
+          "size": 1.2
+        },
+        {
+          "type": "rain",
+          "count": 100,
+          "box": [
+            24,
+            16,
+            20
+          ],
+          "centre": [
+            0,
+            8,
+            -6
+          ],
+          "speed": -14
+        }
+      ],
+      "camera": {
+        "fov": 50,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              1.0,
+              4.7,
+              4.199999999999999
+            ],
+            "target": [
+              0,
+              4.65,
+              -4
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.9299999999999999,
+              4.7,
+              3.6259999999999986
+            ],
+            "target": [
+              0,
+              4.65,
+              -4
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "pop_c",
+          "at": 0,
+          "gain": -2
+        },
+        {
+          "type": "rain_light",
+          "at": 0,
+          "dur": "shot",
+          "gain": -7
+        },
+        {
+          "type": "drip",
+          "word": 47,
+          "gain": -1
+        }
+      ],
+      "set": "waterStreet",
+      "setParams": {
+        "houses": {
+          "sides": [
+            "left",
+            "right"
+          ],
+          "rightX": 20,
+          "rightZ0": -2
+        }
+      },
+      "look": "DAY_SUN",
+      "lookOverrides": {
+        "fog": {
+          "color": "#c6daf0",
+          "density": 0.0035
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -6
+        ],
+        "extent": 32
+      }
+    },
+    {
+      "id": "07_toby_intro",
+      "cue": 52,
+      "actors": [
+        {
+          "character": "toby",
+          "pos": [
+            -1.2,
+            -3.0
+          ],
+          "yaw": 15,
+          "faces": [
+            {
+              "f": 0,
+              "v": "neutralTalk"
+            },
+            {
+              "word": 57,
+              "v": "bigHappy"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "wave",
+              "word": 55
+            }
+          ],
+          "talk": [
+            52,
+            60
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 48,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0.8,
+              4.3,
+              5.2
+            ],
+            "target": [
+              -1.0,
+              3.9,
+              -3.0
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.53,
+              4.3,
+              3.9700000000000006
+            ],
+            "target": [
+              -1.0,
+              3.9,
+              -3.0
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "transition",
+          "at": 0,
+          "gain": -2
+        },
+        {
+          "type": "pop_soft",
+          "word": 55,
+          "gain": -1
+        }
+      ],
+      "set": "kitchen",
+      "setParams": {
+        "chairs": []
+      },
+      "look": "INTERIOR_NEUTRAL",
+      "lookOverrides": {
+        "fog": {
+          "color": "#d5dce6",
+          "density": 0.002
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -2
+        ],
+        "extent": 18
+      }
+    },
+    {
+      "id": "08_pockets_iron",
+      "cue": 61,
+      "actors": [
+        {
+          "character": "toby",
+          "pos": [
+            0.5,
+            -3.0
+          ],
+          "yaw": -10,
+          "faces": [
+            {
+              "f": 0,
+              "v": "smug"
+            },
+            {
+              "word": 66,
+              "v": "deadpan"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "word": 63
+            }
+          ],
+          "talk": [
+            61,
+            68
+          ],
+          "look": [
+            -0.02,
+            0.02
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 48,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              -0.30000000000000004,
+              4.7,
+              4.6
+            ],
+            "target": [
+              0.5,
+              4.65,
+              -3.0
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              -0.252,
+              4.7,
+              4.143999999999999
+            ],
+            "target": [
+              0.5,
+              4.65,
+              -3.0
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "click",
+          "word": 64,
+          "gain": 0
+        },
+        {
+          "type": "bell_pop",
+          "word": 67,
+          "gain": -2
+        }
+      ],
+      "set": "kitchen",
+      "setParams": {
+        "chairs": []
+      },
+      "look": "INTERIOR_NEUTRAL",
+      "lookOverrides": {
+        "fog": {
+          "color": "#d5dce6",
+          "density": 0.002
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -2
+        ],
+        "extent": 18
+      }
+    },
+    {
+      "id": "09_cole_mocks",
+      "cue": 69,
+      "sound": "whoosh",
+      "actors": [
+        {
+          "character": "cole",
+          "pos": [
+            -2.2,
+            -4.5
+          ],
+          "yaw": 35,
+          "faces": [
+            {
+              "f": 0,
+              "v": "laugh"
+            },
+            {
+              "word": 75,
+              "v": "smug"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "handUpQuick",
+              "word": 72
+            }
+          ],
+          "talk": [
+            73,
+            75
+          ],
+          "look": [
+            0.04,
+            0
+          ]
+        },
+        {
+          "character": "toby",
+          "pos": [
+            1.8,
+            -4.5
+          ],
+          "yaw": -35,
+          "faces": [
+            {
+              "f": 0,
+              "v": "deadpan"
+            },
+            {
+              "word": 77,
+              "v": "blank"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "rest",
+              "at": 0
+            }
+          ],
+          "look": [
+            -0.04,
+            0
+          ]
+        }
+      ],
+      "crowds": [
+        {
+          "palette": "water",
+          "count": 26,
+          "area": [
+            -10,
+            -28,
+            10,
+            -10
+          ],
+          "facing": 0,
+          "mood": "happyArcs",
+          "walk": 0.3,
+          "seed": 14
+        }
+      ],
+      "camera": {
+        "fov": 57,
+        "keys": [
+          {
+            "f": -4,
+            "pos": [
+              -7.8,
+              4.4,
+              9.2
+            ],
+            "target": [
+              -6.2,
+              3.8,
+              -4.5
+            ]
+          },
+          {
+            "f": 4,
+            "pos": [
+              0.2,
+              4.3,
+              7.2
+            ],
+            "target": [
+              -0.2,
+              3.9,
+              -4.5
+            ],
+            "ease": "easeOutCubic"
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.12,
+              4.3,
+              4.86
+            ],
+            "target": [
+              -0.2,
+              3.9,
+              -4.5
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "whoosh_quick",
+          "at": 0,
+          "gain": -2
+        },
+        {
+          "type": "pop_b",
+          "word": 75,
+          "gain": -1
+        }
+      ],
+      "set": "waterStreet",
+      "setParams": {
+        "houses": {
+          "sides": [
+            "left",
+            "right"
+          ],
+          "rightX": 20,
+          "rightZ0": -2
+        }
+      },
+      "look": "DAY_SUN",
+      "lookOverrides": {
+        "fog": {
+          "color": "#c6daf0",
+          "density": 0.0035
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -6
+        ],
+        "extent": 32
+      }
+    },
+    {
+      "id": "10_grandpa_rule",
+      "cue": 81,
+      "actors": [
+        {
+          "character": "grandpa",
+          "pos": [
+            -1.4,
+            -3.2
+          ],
+          "yaw": 20,
+          "faces": [
+            {
+              "f": 0,
+              "v": "dotSmile"
+            },
+            {
+              "word": 86,
+              "v": "neutralTalk"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "pointUp",
+              "word": 86
+            }
+          ],
+          "talk": [
+            86,
+            92
+          ],
+          "look": [
+            0.03,
+            0
+          ]
+        },
+        {
+          "character": "toby",
+          "pos": [
+            1.6,
+            -3.0
+          ],
+          "yaw": -25,
+          "faces": [
+            {
+              "f": 0,
+              "v": "neutralTalk"
+            },
+            {
+              "word": 89,
+              "v": "worried"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "rest",
+              "at": 0
+            }
+          ],
+          "look": [
+            -0.04,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 48,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0.2,
+              4.3,
+              6.2
+            ],
+            "target": [
+              0.0,
+              3.9,
+              -3.1
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.17200000000000001,
+              4.3,
+              4.898
+            ],
+            "target": [
+              0.0,
+              3.9,
+              -3.1
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "transition",
+          "at": 0,
+          "gain": -2
+        },
+        {
+          "type": "clock_tick",
+          "word": 83,
+          "dur": 2.8,
+          "gain": -4
+        }
+      ],
+      "set": "kitchen",
+      "setParams": {
+        "chairs": []
+      },
+      "look": "INTERIOR_NEUTRAL",
+      "lookOverrides": {
+        "fog": {
+          "color": "#d5dce6",
+          "density": 0.002
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -2
+        ],
+        "extent": 18
+      }
+    },
+    {
+      "id": "11_street_hums",
+      "cue": 93,
+      "sound": "hit",
+      "actors": [
+        {
+          "character": "toby",
+          "pos": [
+            0,
+            -4.5
+          ],
+          "yaw": 0,
+          "faces": [
+            {
+              "f": 0,
+              "v": "worried"
+            },
+            {
+              "word": 97,
+              "v": "hollowShock"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "armsUp",
+              "word": 98
+            }
+          ],
+          "talk": [
+            93,
+            100
+          ],
+          "look": [
+            0,
+            0.04
+          ]
+        }
+      ],
+      "crowds": [
+        {
+          "palette": "water",
+          "count": 28,
+          "area": [
+            -10,
+            -30,
+            10,
+            -10
+          ],
+          "facing": 0,
+          "mood": "worried",
+          "walk": 0.4,
+          "seed": 19
+        }
+      ],
+      "vfx": [
+        {
+          "type": "rain",
+          "count": 160,
+          "box": [
+            26,
+            20,
+            26
+          ],
+          "centre": [
+            0,
+            8,
+            -8
+          ],
+          "speed": -22
+        }
+      ],
+      "camera": {
+        "fov": 57,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0,
+              4.3,
+              8.0
+            ],
+            "target": [
+              0,
+              3.9,
+              -4.5
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.0,
+              4.3,
+              5.25
+            ],
+            "target": [
+              0,
+              3.9,
+              -4.5
+            ],
+            "ease": "linear"
+          }
+        ],
+        "shake": [
+          {
+            "f0": 15,
+            "f1": 65,
+            "ampDeg": [
+              0.06,
+              0.35
+            ],
+            "mode": "alt",
+            "bursts": 2
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "riser_fear",
+          "word": 93,
+          "lead": 1.0,
+          "gain": -2
+        },
+        {
+          "type": "rain_light",
+          "at": 0,
+          "dur": "shot",
+          "gain": -4
+        }
+      ],
+      "set": "waterStreet",
+      "setParams": {
+        "houses": {
+          "sides": [
+            "left",
+            "right"
+          ],
+          "rightX": 20,
+          "rightZ0": -2
+        }
+      },
+      "look": "DUSK_MAGENTA",
+      "lookOverrides": {
+        "fog": {
+          "color": "#8f84a8",
+          "density": 0.0038
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -6
+        ],
+        "extent": 32
+      }
+    },
+    {
+      "id": "12_silver_drops",
+      "cue": 101,
+      "actors": [
+        {
+          "character": "toby",
+          "pos": [
+            -1.5,
+            -4
+          ],
+          "yaw": 15,
+          "faces": [
+            {
+              "f": 0,
+              "v": "hollowShock"
+            },
+            {
+              "word": 104,
+              "v": "scream"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "armsUp",
+              "at": 0
+            }
+          ],
+          "look": [
+            0,
+            -0.05
+          ]
+        }
+      ],
+      "crowds": [
+        {
+          "palette": "water",
+          "count": 32,
+          "area": [
+            -14,
+            -26,
+            14,
+            -10
+          ],
+          "facing": 0,
+          "mood": "panic",
+          "walk": 0.6,
+          "run": true,
+          "seed": 22
+        }
+      ],
+      "vfx": [
+        {
+          "type": "rain",
+          "count": 360,
+          "box": [
+            32,
+            26,
+            32
+          ],
+          "centre": [
+            0,
+            10,
+            -8
+          ],
+          "speed": -34
+        },
+        {
+          "type": "steam",
+          "count": 20,
+          "box": [
+            26,
+            8,
+            20
+          ],
+          "centre": [
+            0,
+            14,
+            -10
+          ],
+          "size": 1.1
+        }
+      ],
+      "camera": {
+        "fov": 57,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              2,
+              3.6,
+              8.5
+            ],
+            "target": [
+              -1,
+              4.4,
+              -4
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0,
+              4.2,
+              6.2
+            ],
+            "target": [
+              -1,
+              4.8,
+              -4
+            ],
+            "ease": "linear"
+          }
+        ],
+        "shake": [
+          {
+            "f0": 0,
+            "f1": 55,
+            "ampDeg": [
+              0.1,
+              0.45
+            ],
+            "mode": "random"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "rain_heavy",
+          "at": 0,
+          "dur": "shot",
+          "gain": -2
+        },
+        {
+          "type": "crowd_panic",
+          "at": 0,
+          "dur": "shot",
+          "gain": -5
+        },
+        {
+          "type": "thunder",
+          "at": 5,
+          "gain": -3
+        }
+      ],
+      "set": "nightField",
+      "look": "NIGHT_EMBER",
+      "lookOverrides": {
+        "lights": {
+          "key": {
+            "color": "#ffd8c0",
+            "intensity": 3.4,
+            "from": [
+              -0.35,
+              0.6,
+              0.8
+            ],
+            "shadow": true
+          },
+          "hemi": {
+            "sky": "#54658c",
+            "ground": "#222638",
+            "intensity": 0.9
+          }
+        },
+        "fog": {
+          "color": "#262d42",
+          "density": 0.004
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -4
+        ],
+        "extent": 34
+      }
+    },
+    {
+      "id": "13_cole_lifts",
+      "cue": 107,
+      "sound": "whoosh",
+      "actors": [
+        {
+          "character": "cole",
+          "pos": [
+            -3.5,
+            -5
+          ],
+          "yaw": 70,
+          "faces": [
+            {
+              "f": 0,
+              "v": "worried"
+            },
+            {
+              "word": 112,
+              "v": "scream"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "runLeaning",
+              "at": -100
+            },
+            {
+              "clip": "armsUp",
+              "word": 112
+            }
+          ],
+          "to": [
+            2.5,
+            -5
+          ]
+        }
+      ],
+      "crowds": [
+        {
+          "palette": "water",
+          "count": 24,
+          "area": [
+            -10,
+            -30,
+            10,
+            -12
+          ],
+          "facing": 0,
+          "mood": "panic",
+          "walk": 0.5,
+          "seed": 25
+        }
+      ],
+      "vfx": [
+        {
+          "type": "rain",
+          "count": 280,
+          "box": [
+            30,
+            24,
+            30
+          ],
+          "centre": [
+            0,
+            10,
+            -8
+          ],
+          "speed": -30
+        }
+      ],
+      "camera": {
+        "fov": 57,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              -3.5,
+              4.3,
+              7.5
+            ],
+            "target": [
+              -3.5,
+              4.0,
+              -5
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              2.5,
+              4.3,
+              7.2
+            ],
+            "target": [
+              2.5,
+              4.5,
+              -5
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "whoosh_air",
+          "word": 112,
+          "gain": 0
+        },
+        {
+          "type": "rain_heavy",
+          "at": 0,
+          "dur": "shot",
+          "gain": -3
+        }
+      ],
+      "set": "fireStreet",
+      "setParams": {
+        "houses": {
+          "sides": [
+            "left",
+            "right"
+          ],
+          "rightX": 20,
+          "rightZ0": -2
+        }
+      },
+      "look": "NIGHT_EMBER",
+      "lookOverrides": {
+        "lights": {
+          "key": {
+            "color": "#ffd8c0",
+            "intensity": 3.5,
+            "from": [
+              -0.35,
+              0.6,
+              0.8
+            ],
+            "shadow": true
+          },
+          "hemi": {
+            "sky": "#4d5d82",
+            "ground": "#202330",
+            "intensity": 0.9
+          }
+        },
+        "fog": {
+          "color": "#242b3d",
+          "density": 0.0035
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -6
+        ],
+        "extent": 32
+      }
+    },
+    {
+      "id": "14_mayor_ropes",
+      "cue": 116,
+      "actors": [
+        {
+          "character": "mayor",
+          "pos": [
+            -1.0,
+            -4.5
+          ],
+          "yaw": 10,
+          "faces": [
+            {
+              "f": 0,
+              "v": "angryTalk"
+            },
+            {
+              "word": 120,
+              "v": "hollowShock"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "castForward",
+              "word": 118
+            }
+          ],
+          "look": [
+            0,
+            -0.05
+          ]
+        }
+      ],
+      "crowds": [
+        {
+          "palette": "water",
+          "count": 22,
+          "area": [
+            -10,
+            -28,
+            10,
+            -11
+          ],
+          "facing": 0,
+          "mood": "panic",
+          "seed": 28
+        }
+      ],
+      "vfx": [
+        {
+          "type": "rain",
+          "count": 260,
+          "box": [
+            26,
+            22,
+            26
+          ],
+          "centre": [
+            0,
+            9,
+            -7
+          ],
+          "speed": -28
+        }
+      ],
+      "camera": {
+        "fov": 57,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              1.0,
+              4.3,
+              7.0
+            ],
+            "target": [
+              -1.0,
+              3.9,
+              -4.5
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.56,
+              4.3,
+              4.470000000000001
+            ],
+            "target": [
+              -1.0,
+              3.9,
+              -4.5
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "whoosh_short",
+          "word": 118,
+          "gain": 0
+        },
+        {
+          "type": "rain_heavy",
+          "at": 0,
+          "dur": "shot",
+          "gain": -3
+        }
+      ],
+      "set": "fireStreet",
+      "setParams": {
+        "houses": {
+          "sides": [
+            "left",
+            "right"
+          ],
+          "rightX": 20,
+          "rightZ0": -2
+        }
+      },
+      "look": "NIGHT_EMBER",
+      "lookOverrides": {
+        "lights": {
+          "key": {
+            "color": "#ffd8c0",
+            "intensity": 3.5,
+            "from": [
+              -0.35,
+              0.6,
+              0.8
+            ],
+            "shadow": true
+          },
+          "hemi": {
+            "sky": "#4d5d82",
+            "ground": "#202330",
+            "intensity": 0.9
+          }
+        },
+        "fog": {
+          "color": "#242b3d",
+          "density": 0.0035
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -6
+        ],
+        "extent": 32
+      }
+    },
+    {
+      "id": "15_guards_snap",
+      "cue": 123,
+      "sound": "hit",
+      "actors": [
+        {
+          "character": "guard",
+          "pos": [
+            -1.8,
+            -4.5
+          ],
+          "yaw": 25,
+          "faces": [
+            {
+              "f": 0,
+              "v": "grittedAngry"
+            },
+            {
+              "word": 130,
+              "v": "scream"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "castUpBoth",
+              "word": 125
+            }
+          ],
+          "look": [
+            0,
+            -0.03
+          ]
+        },
+        {
+          "character": "farmer",
+          "pos": [
+            1.8,
+            -4.5
+          ],
+          "yaw": -25,
+          "faces": [
+            {
+              "f": 0,
+              "v": "worried"
+            },
+            {
+              "word": 130,
+              "v": "hollowShock"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "reachForward",
+              "word": 125
+            }
+          ],
+          "look": [
+            0,
+            -0.03
+          ]
+        }
+      ],
+      "crowds": [
+        {
+          "palette": "water",
+          "count": 26,
+          "area": [
+            -12,
+            -26,
+            12,
+            -10
+          ],
+          "facing": 0,
+          "mood": "panic",
+          "seed": 31
+        }
+      ],
+      "vfx": [
+        {
+          "type": "rain",
+          "count": 300,
+          "box": [
+            30,
+            24,
+            30
+          ],
+          "centre": [
+            0,
+            10,
+            -8
+          ],
+          "speed": -32
+        }
+      ],
+      "camera": {
+        "fov": 57,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0,
+              4.3,
+              7.6
+            ],
+            "target": [
+              0,
+              3.9,
+              -4.5
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.0,
+              4.3,
+              5.18
+            ],
+            "target": [
+              0,
+              3.9,
+              -4.5
+            ],
+            "ease": "linear"
+          }
+        ],
+        "shake": [
+          {
+            "f0": 40,
+            "f1": 65,
+            "ampDeg": [
+              0.15,
+              0.5
+            ],
+            "decay": 0.74
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "rain_heavy",
+          "at": 0,
+          "dur": "shot",
+          "gain": -3
+        },
+        {
+          "type": "thunder",
+          "word": 130,
+          "gain": -1
+        }
+      ],
+      "set": "nightField",
+      "look": "NIGHT_EMBER",
+      "lookOverrides": {
+        "lights": {
+          "key": {
+            "color": "#ffd8c0",
+            "intensity": 3.4,
+            "from": [
+              -0.35,
+              0.6,
+              0.8
+            ],
+            "shadow": true
+          },
+          "hemi": {
+            "sky": "#54658c",
+            "ground": "#222638",
+            "intensity": 0.9
+          }
+        },
+        "fog": {
+          "color": "#262d42",
+          "density": 0.004
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -4
+        ],
+        "extent": 34
+      }
+    },
+    {
+      "id": "16_reframe",
+      "cue": 133,
+      "actors": [
+        {
+          "character": "toby",
+          "pos": [
+            0,
+            -4
+          ],
+          "yaw": 0,
+          "faces": [
+            {
+              "f": 0,
+              "v": "blank"
+            },
+            {
+              "word": 139,
+              "v": "smug"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "pointUp",
+              "word": 139
+            }
+          ],
+          "talk": [
+            133,
+            147
+          ],
+          "look": [
+            0,
+            -0.05
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "rain",
+          "count": 240,
+          "box": [
+            26,
+            22,
+            26
+          ],
+          "centre": [
+            0,
+            10,
+            -8
+          ],
+          "speed": -26
+        },
+        {
+          "type": "steam",
+          "count": 24,
+          "box": [
+            24,
+            6,
+            18
+          ],
+          "centre": [
+            0,
+            14,
+            -8
+          ],
+          "size": 1.1
+        }
+      ],
+      "camera": {
+        "fov": 50,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0.8,
+              4.7,
+              4.199999999999999
+            ],
+            "target": [
+              0,
+              4.65,
+              -4
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.744,
+              4.7,
+              3.6259999999999986
+            ],
+            "target": [
+              0,
+              4.65,
+              -4
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "riser_burst",
+          "word": 139,
+          "lead": 2.31,
+          "gain": -2
+        },
+        {
+          "type": "rain_heavy",
+          "at": 0,
+          "dur": "shot",
+          "gain": -5
+        }
+      ],
+      "set": "nightField",
+      "look": "NIGHT_EMBER",
+      "lookOverrides": {
+        "lights": {
+          "key": {
+            "color": "#ffd8c0",
+            "intensity": 3.4,
+            "from": [
+              -0.35,
+              0.6,
+              0.8
+            ],
+            "shadow": true
+          },
+          "hemi": {
+            "sky": "#54658c",
+            "ground": "#222638",
+            "intensity": 0.9
+          }
+        },
+        "fog": {
+          "color": "#262d42",
+          "density": 0.004
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -4
+        ],
+        "extent": 34
+      }
+    },
+    {
+      "id": "17_chain_clank",
+      "cue": 148,
+      "sound": "whoosh",
+      "actors": [
+        {
+          "character": "toby",
+          "pos": [
+            -1.6,
+            -4.5
+          ],
+          "yaw": 30,
+          "faces": [
+            {
+              "f": 0,
+              "v": "grittedAngry"
+            },
+            {
+              "word": 157,
+              "v": "angryTalk"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "castForward",
+              "word": 157
+            }
+          ],
+          "talk": [
+            148,
+            162
+          ],
+          "look": [
+            0.04,
+            0
+          ]
+        },
+        {
+          "character": "cole",
+          "pos": [
+            1.8,
+            -4.5
+          ],
+          "yaw": -30,
+          "faces": [
+            {
+              "f": 0,
+              "v": "scream"
+            },
+            {
+              "word": 158,
+              "v": "hollowShock"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "armsUp",
+              "at": 0
+            }
+          ],
+          "look": [
+            -0.04,
+            0
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "rain",
+          "count": 320,
+          "box": [
+            28,
+            24,
+            28
+          ],
+          "centre": [
+            0,
+            10,
+            -8
+          ],
+          "speed": -30
+        }
+      ],
+      "camera": {
+        "fov": 57,
+        "keys": [
+          {
+            "f": -4,
+            "pos": [
+              -7.8,
+              4.4,
+              9.2
+            ],
+            "target": [
+              -6.0,
+              3.8,
+              -4.5
+            ]
+          },
+          {
+            "f": 4,
+            "pos": [
+              0.2,
+              4.3,
+              7.2
+            ],
+            "target": [
+              0.0,
+              3.9,
+              -4.5
+            ],
+            "ease": "easeOutCubic"
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.156,
+              4.3,
+              4.626
+            ],
+            "target": [
+              0.0,
+              3.9,
+              -4.5
+            ],
+            "ease": "linear"
+          }
+        ],
+        "shake": [
+          {
+            "f0": 115,
+            "f1": 140,
+            "ampDeg": [
+              0.18,
+              0.55
+            ],
+            "decay": 0.73
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "whoosh_air",
+          "at": 0,
+          "gain": -1
+        },
+        {
+          "type": "rain_heavy",
+          "at": 0,
+          "dur": "shot",
+          "gain": -3
+        },
+        {
+          "type": "click",
+          "word": 149,
+          "gain": 1
+        },
+        {
+          "type": "bell_pop",
+          "word": 163,
+          "gain": 1
+        }
+      ],
+      "set": "fireStreet",
+      "setParams": {
+        "houses": {
+          "sides": [
+            "left",
+            "right"
+          ],
+          "rightX": 20,
+          "rightZ0": -2
+        }
+      },
+      "look": "NIGHT_EMBER",
+      "lookOverrides": {
+        "lights": {
+          "key": {
+            "color": "#ffd8c0",
+            "intensity": 3.5,
+            "from": [
+              -0.35,
+              0.6,
+              0.8
+            ],
+            "shadow": true
+          },
+          "hemi": {
+            "sky": "#4d5d82",
+            "ground": "#202330",
+            "intensity": 0.9
+          }
+        },
+        "fog": {
+          "color": "#242b3d",
+          "density": 0.0035
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -6
+        ],
+        "extent": 32
+      }
+    },
+    {
+      "id": "18_up_up_up",
+      "cue": 164,
+      "actors": [
+        {
+          "character": "toby",
+          "pos": [
+            -1.2,
+            -4
+          ],
+          "yaw": 15,
+          "faces": [
+            {
+              "f": 0,
+              "v": "grittedAngry"
+            },
+            {
+              "word": 171,
+              "v": "nervous"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "castUpBoth",
+              "at": 0
+            }
+          ],
+          "talk": [
+            164,
+            173
+          ],
+          "look": [
+            0,
+            -0.05
+          ]
+        },
+        {
+          "character": "cole",
+          "pos": [
+            1.6,
+            -4
+          ],
+          "yaw": -15,
+          "faces": [
+            {
+              "f": 0,
+              "v": "scream"
+            },
+            {
+              "word": 171,
+              "v": "worried"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "armsUp",
+              "at": 0
+            }
+          ],
+          "look": [
+            0,
+            -0.05
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "rain",
+          "count": 360,
+          "box": [
+            30,
+            26,
+            30
+          ],
+          "centre": [
+            0,
+            10,
+            -8
+          ],
+          "speed": -36
+        }
+      ],
+      "camera": {
+        "fov": 57,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0,
+              4.3,
+              7.4
+            ],
+            "target": [
+              0.2,
+              3.9,
+              -4.0
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.044000000000000004,
+              4.3,
+              4.892
+            ],
+            "target": [
+              0.2,
+              3.9,
+              -4.0
+            ],
+            "ease": "linear"
+          }
+        ],
+        "shake": [
+          {
+            "f0": 0,
+            "f1": 80,
+            "ampDeg": [
+              0.12,
+              0.45
+            ],
+            "mode": "alt",
+            "bursts": 3
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "rain_heavy",
+          "at": 0,
+          "dur": "shot",
+          "gain": -2
+        },
+        {
+          "type": "riser",
+          "word": 171,
+          "lead": 1.84,
+          "gain": -3
+        }
+      ],
+      "set": "nightField",
+      "look": "NIGHT_EMBER",
+      "lookOverrides": {
+        "lights": {
+          "key": {
+            "color": "#ffd8c0",
+            "intensity": 3.4,
+            "from": [
+              -0.35,
+              0.6,
+              0.8
+            ],
+            "shadow": true
+          },
+          "hemi": {
+            "sky": "#54658c",
+            "ground": "#222638",
+            "intensity": 0.9
+          }
+        },
+        "fog": {
+          "color": "#262d42",
+          "density": 0.004
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -4
+        ],
+        "extent": 34
+      }
+    },
+    {
+      "id": "19_town_staring",
+      "cue": 174,
+      "actors": [
+        {
+          "character": "toby",
+          "pos": [
+            -1.5,
+            -4.5
+          ],
+          "yaw": 20,
+          "faces": [
+            {
+              "f": 0,
+              "v": "blank"
+            },
+            {
+              "word": 184,
+              "v": "dotSmile"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "rest",
+              "at": 0
+            }
+          ],
+          "talk": [
+            174,
+            188
+          ],
+          "look": [
+            0.04,
+            0
+          ]
+        },
+        {
+          "character": "cole",
+          "pos": [
+            1.5,
+            -4.5
+          ],
+          "yaw": -20,
+          "faces": [
+            {
+              "f": 0,
+              "v": "blank"
+            },
+            {
+              "word": 184,
+              "v": "happyArcs"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "shrugOut",
+              "word": 179
+            }
+          ],
+          "look": [
+            -0.04,
+            0
+          ]
+        }
+      ],
+      "crowds": [
+        {
+          "palette": "water",
+          "count": 34,
+          "area": [
+            -11,
+            -30,
+            11,
+            -10
+          ],
+          "facing": 0,
+          "mood": "stunned",
+          "seed": 37
+        }
+      ],
+      "camera": {
+        "fov": 57,
+        "keys": [
+          {
+            "u": 0,
+            "pos": [
+              0,
+              4.4,
+              8.8
+            ],
+            "target": [
+              0,
+              3.8,
+              -5
+            ]
+          },
+          {
+            "u": 1,
+            "pos": [
+              0,
+              4.2,
+              6.8
+            ],
+            "target": [
+              0,
+              3.8,
+              -5
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "transition",
+          "at": 0,
+          "gain": -2
+        },
+        {
+          "type": "pop_soft_in",
+          "word": 179,
+          "gain": 0
+        },
+        {
+          "type": "crowd_cheer",
+          "word": 184,
+          "dur": 4.5,
+          "gain": -5
+        }
+      ],
+      "set": "waterStreet",
+      "setParams": {
+        "houses": {
+          "sides": [
+            "left",
+            "right"
+          ],
+          "rightX": 20,
+          "rightZ0": -2
+        }
+      },
+      "look": "DUSK_MAGENTA",
+      "lookOverrides": {
+        "fog": {
+          "color": "#8f84a8",
+          "density": 0.0038
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -6
+        ],
+        "extent": 32
+      }
+    },
+    {
+      "id": "20_coda",
+      "cue": 189,
+      "sound": "whoosh",
+      "actors": [
+        {
+          "character": "toby",
+          "pos": [
+            -1.4,
+            -4.2
+          ],
+          "yaw": 20,
+          "faces": [
+            {
+              "f": 0,
+              "v": "smug"
+            },
+            {
+              "word": 198,
+              "v": "bigHappy"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "word": 198
+            }
+          ],
+          "talk": [
+            189,
+            203
+          ],
+          "look": [
+            0.03,
+            0
+          ]
+        },
+        {
+          "character": "cole",
+          "pos": [
+            1.6,
+            -4.2
+          ],
+          "yaw": -25,
+          "faces": [
+            {
+              "f": 0,
+              "v": "happyArcs"
+            },
+            {
+              "word": 199,
+              "v": "laugh"
+            }
+          ],
+          "clips": [
+            {
+              "clip": "wave",
+              "word": 196
+            }
+          ],
+          "look": [
+            -0.04,
+            0
+          ]
+        }
+      ],
+      "crowds": [
+        {
+          "palette": "water",
+          "count": 24,
+          "area": [
+            -10,
+            -28,
+            10,
+            -11
+          ],
+          "facing": 0,
+          "mood": "happyArcs",
+          "walk": 0.35,
+          "bothWays": true,
+          "seed": 41
+        }
+      ],
+      "camera": {
+        "fov": 57,
+        "keys": [
+          {
+            "f": -4,
+            "pos": [
+              -8,
+              4.4,
+              9.2
+            ],
+            "target": [
+              -5.9,
+              3.8,
+              -4.2
+            ]
+          },
+          {
+            "f": 4,
+            "pos": [
+              0,
+              4.3,
+              7.2
+            ],
+            "target": [
+              0.1,
+              3.9,
+              -4.2
+            ],
+            "ease": "easeOutCubic"
+          },
+          {
+            "u": 1,
+            "pos": [
+              0.018,
+              4.3,
+              5.148
+            ],
+            "target": [
+              0.1,
+              3.9,
+              -4.2
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "type": "whoosh_quick",
+          "at": 0,
+          "gain": -2
+        },
+        {
+          "type": "pop_c",
+          "word": 198,
+          "gain": -1
+        },
+        {
+          "type": "crowd_cheer",
+          "at": 0,
+          "dur": "shot",
+          "gain": -7
+        }
+      ],
+      "set": "waterStreet",
+      "setParams": {
+        "houses": {
+          "sides": [
+            "left",
+            "right"
+          ],
+          "rightX": 20,
+          "rightZ0": -2
+        }
+      },
+      "look": "PEACH_HIGHKEY",
+      "lookOverrides": {
+        "fog": {
+          "color": "#f0d4ae",
+          "density": 0.003
+        }
+      },
+      "shadow": {
+        "focus": [
+          0,
+          2,
+          -6
+        ],
+        "extent": 30
+      }
+    }
+  ]
+}

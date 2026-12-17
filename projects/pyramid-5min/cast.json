@@ -1,0 +1,65 @@
+{
+  "narrator": {
+    "skin": "#e5b899",
+    "hair": { "style": "spikyTop", "color": "#3d281e" },
+    "outfit": {
+      "torso": { "kind": "varsity", "color": "#1d6b73", "strip": "#f59e0b", "trim": "#ffffff" },
+      "sleeves": { "color": "#1d6b73", "length": 1, "cuff": "#f59e0b" },
+      "legs": { "color": "#1e293b", "length": 1, "shoes": "#f8fafc" }
+    }
+  },
+  "brad": {
+    "skin": "#d9a27a",
+    "hair": { "style": "curly", "color": "#5c3a21" },
+    "outfit": {
+      "torso": { "kind": "varsity", "color": "#991b1b", "strip": "#e2e8f0", "trim": "#fbbf24" },
+      "sleeves": { "color": "#991b1b", "length": 1, "cuff": "#e2e8f0" },
+      "legs": { "color": "#334155", "length": 1, "shoes": "#111827" }
+    }
+  },
+  "nuri": {
+    "skin": "#c68b65",
+    "hair": { "style": "sidePart", "color": "#1c1917" },
+    "outfit": {
+      "torso": { "kind": "coat", "color": "#4c1d95", "trim": "#f59e0b" },
+      "sleeves": { "color": "#4c1d95", "length": 1, "cuff": "#f59e0b" },
+      "legs": { "color": "#f5f0e1", "length": 1, "shoes": "#78350f" }
+    }
+  },
+  "khufu": {
+    "skin": "#c68b65",
+    "hair": { "style": "bald", "color": "#c68b65" },
+    "outfit": {
+      "torso": { "kind": "coat", "color": "#d97706", "trim": "#fef3c7" },
+      "sleeves": { "color": "#f5f0e1", "length": 0.4, "cuff": "#d97706" },
+      "legs": { "color": "#f5f0e1", "length": 1, "shoes": "#b45309" }
+    }
+  },
+  "worker": {
+    "skin": "#b87a56",
+    "hair": { "style": "sidePart", "color": "#292524" },
+    "outfit": {
+      "torso": { "kind": "plain", "color": "#d6c3a5" },
+      "sleeves": { "color": "#d6c3a5", "length": 0.4 },
+      "legs": { "color": "#b89f7d", "length": 0.65, "shoes": "#78350f" }
+    }
+  },
+  "guard": {
+    "skin": "#b87a56",
+    "hair": { "style": "beanie", "color": "#b45309" },
+    "outfit": {
+      "torso": { "kind": "coat", "color": "#7c2d12", "trim": "#fbbf24" },
+      "sleeves": { "color": "#7c2d12", "length": 0.4 },
+      "legs": { "color": "#451a03", "length": 1, "shoes": "#1c1917" }
+    }
+  },
+  "general": {
+    "skin": "#e8c3a5",
+    "hair": { "style": "beanie", "color": "#334155" },
+    "outfit": {
+      "torso": { "kind": "coat", "color": "#475569", "trim": "#cbd5e1" },
+      "sleeves": { "color": "#475569", "length": 1, "cuff": "#94a3b8" },
+      "legs": { "color": "#1e293b", "length": 1, "shoes": "#0f172a" }
+    }
+  }
+}
