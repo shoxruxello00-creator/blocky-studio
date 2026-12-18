@@ -19,11 +19,11 @@ on:
 jobs:
   render-chunk:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 120
     strategy:
       fail-fast: false
       matrix:
-        chunk: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+        chunk: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
 
     steps:
       - name: Checkout repository
@@ -57,7 +57,7 @@ jobs:
             npx tsx scripts/build-video.ts "$PROJ"
           fi
 
-      - name: Render chunk ${{ matrix.chunk }}/10
+      - name: Render chunk ${{ matrix.chunk }}/20
         run: |
           mkdir -p out
           RANGE=$(node -e '
@@ -65,8 +65,8 @@ jobs:
             const data = JSON.parse(fs.readFileSync("projects/${{ inputs.project }}/final.json", "utf8"));
             const total = data.shots.shots.reduce((n, s) => n + s.frames, 0);
             const idx = ${{ matrix.chunk }};
-            const start = Math.floor(total * idx / 10);
-            const end = Math.floor(total * (idx + 1) / 10) - 1;
+            const start = Math.floor(total * idx / 20);
+            const end = Math.floor(total * (idx + 1) / 20) - 1;
             console.log(`${start}-${end}`);
           ')
           echo "Rendering frames $RANGE"
@@ -105,7 +105,7 @@ jobs:
       - name: Merge chunks and attach audio
         run: |
           mkdir -p out
-          for i in $(seq 0 9); do
+          for i in $(seq 0 19); do
             echo "file '$PWD/chunks/chunk-$i.mp4'" >> list.txt
           done
           AUDIO="public/audio/${{ inputs.project }}.wav"
