@@ -102,6 +102,9 @@ jobs:
           path: chunks
           merge-multiple: true
 
+      - name: Install ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends ffmpeg
+
       - name: Merge chunks and attach audio
         run: |
           mkdir -p out
