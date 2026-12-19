@@ -84,7 +84,7 @@ jobs:
         with:
           name: "chunk-${{ matrix.chunk }}"
           path: "out/chunk-${{ matrix.chunk }}.mp4"
-          retention-days: 1
+          retention-days: 7
 
   merge:
     needs: render-chunk
